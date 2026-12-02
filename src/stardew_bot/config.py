@@ -35,8 +35,8 @@ class BotConfig:
     wiki_timeout_seconds: float = 5.0
     repo_url: str = "https://github.com/imjiiio/stardew-reddit-bot"
 
-    user_cooldown_seconds: int = 120
-    thread_cooldown_seconds: int = 60
+    user_cooldown_seconds: int = 30
+    thread_cooldown_seconds: int = 15
     poll_pause_seconds: float = 2.0
     backoff_base_seconds: float = 5.0
     backoff_max_seconds: float = 300.0
@@ -76,8 +76,8 @@ class BotConfig:
             repo_url=os.getenv(
                 "BOT_REPO_URL", "https://github.com/imjiiio/stardew-reddit-bot"
             ).strip(),
-            user_cooldown_seconds=max(0, int(os.getenv("USER_COOLDOWN_SECONDS", "120"))),
-            thread_cooldown_seconds=max(0, int(os.getenv("THREAD_COOLDOWN_SECONDS", "60"))),
+            user_cooldown_seconds=max(0, int(os.getenv("USER_COOLDOWN_SECONDS", "30"))),
+            thread_cooldown_seconds=max(0, int(os.getenv("THREAD_COOLDOWN_SECONDS", "15"))),
             poll_pause_seconds=max(0.5, float(os.getenv("POLL_PAUSE_SECONDS", "2.0"))),
             backoff_base_seconds=max(1.0, float(os.getenv("BACKOFF_BASE_SECONDS", "5.0"))),
             backoff_max_seconds=max(10.0, float(os.getenv("BACKOFF_MAX_SECONDS", "300.0"))),
