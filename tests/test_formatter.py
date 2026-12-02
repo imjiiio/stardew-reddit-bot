@@ -21,7 +21,7 @@ def test_format_known_item_with_spoiler_and_wiki_link():
 
 def test_dedupes_aliases_to_single_canonical_item():
     kb = KnowledgeBase.from_json(DATA_PATH)
-    result = build_item_reply(("Pig", "pigs", "truffle"), kb)
+    result = build_item_reply(("Pig", "pigs", "PIG"), kb)
     assert result.matched_items == ("Pig",)
 
 
