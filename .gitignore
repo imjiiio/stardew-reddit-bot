@@ -1,0 +1,30 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local runtime data & logs
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+logs/
+bot_state.sqlite*
+
+# OS & Editors
+.DS_Store
+.vscode/
+.idea/
