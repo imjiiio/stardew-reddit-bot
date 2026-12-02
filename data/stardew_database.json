@@ -5,6 +5,7 @@
     "season": "All",
     "description": "A farm animal that lives in a Coop and lays Eggs daily.",
     "trivia": "A Blue Chicken egg was added to Terraria with ConcernedApe's permission in October 2022.",
+    "quick_facts": "Coop animal (800g at Marnie's); lays Eggs daily",
     "aliases": [
       "chickens",
       "blue chicken",
@@ -18,6 +19,7 @@
     "season": "All",
     "description": "A farm animal that lives in a Barn and produces Milk daily.",
     "trivia": "Leaving pregnancy enabled gives Cows a small overnight chance to give birth to a calf.",
+    "quick_facts": "Barn animal (1,500g at Marnie's); produces Milk daily",
     "aliases": [
       "cows"
     ]
@@ -28,6 +30,7 @@
     "season": "All",
     "description": "A Coop animal hatched by placing a Dinosaur Egg into an Incubator.",
     "trivia": "Always place your first Dinosaur Egg in the Incubator instead of donating it to the Museum!",
+    "quick_facts": "Big/Deluxe Coop animal; lays Dinosaur Eggs every 7 days",
     "aliases": [
       "dinosaurs",
       "dino"
@@ -39,6 +42,7 @@
     "season": "All",
     "description": "An animal that lives in a Big Coop and produces Duck Eggs and Duck Feathers.",
     "trivia": "Ducks can actually hop into and swim in your farm pond!",
+    "quick_facts": "Big Coop animal (1,200g); produces Duck Eggs & Duck Feathers every 2 days",
     "aliases": [
       "ducks"
     ]
@@ -49,6 +53,7 @@
     "season": "All",
     "description": "A Big Barn animal that produces Goat Milk every other day.",
     "trivia": "Goat Cheese sells for more per unit, though Cows often edge out Goats on daily gold without Artisan.",
+    "quick_facts": "Big Barn animal (4,000g); produces Goat Milk every 2 days",
     "aliases": [
       "goats"
     ]
@@ -59,6 +64,7 @@
     "season": "All",
     "description": "A mount unlocked with the Stable that boosts movement speed by 30%.",
     "trivia": "You can place hats on your Horse!",
+    "quick_facts": "Unlocked with Stable (10,000g + 100 Hardwood + 5 Iron Bars); +30% speed",
     "aliases": [
       "horses"
     ]
@@ -69,6 +75,7 @@
     "season": "All",
     "description": "The player can adopt a cat or dog early in the game, and later adopt additional pets including turtles.",
     "trivia": "Hats can be placed on Cats and Dogs, but not on Turtles.",
+    "quick_facts": "Max friendship (1,000 pts) counts toward Grandpa's Evaluation",
     "aliases": [
       "pet",
       "cat",
@@ -82,6 +89,7 @@
     "season": "Spring, Summer, Fall",
     "description": "A Deluxe Barn animal that digs up Truffles when let outside on non-rainy days.",
     "trivia": "With the Botanist profession, every Truffle a Pig finds is guaranteed Iridium quality!",
+    "quick_facts": "Deluxe Barn animal (16,000g); finds Truffles outdoors on non-rainy days",
     "aliases": [
       "pigs"
     ]
@@ -92,6 +100,7 @@
     "season": "All",
     "description": "A farm animal that lives in a Deluxe Coop and drops Wool and Rabbit's Feet.",
     "trivia": "Rabbits are the only livestock animals that cannot reproduce in-game.",
+    "quick_facts": "Deluxe Coop animal (8,000g); drops Wool & Rabbit's Feet every 4 days",
     "aliases": [
       "rabbits"
     ]
@@ -102,6 +111,34 @@
     "season": "All",
     "description": "A Deluxe Barn animal that produces Wool when sheared.",
     "trivia": "With the Shepherd profession and max friendship/happiness, Sheep can produce Wool every single day.",
+    "quick_facts": "Deluxe Barn animal (8,000g); produces Wool every 3 days (daily w/ Shepherd)",
+    "aliases": []
+  },
+  {
+    "item": "Aged Roe",
+    "category": "Artisan Goods",
+    "season": "All",
+    "description": "Produced by placing Fish Pond Roe inside a Preserves Jar for 2-3 days.",
+    "trivia": "Legend and Lava Eel Aged Roe are massive passive money makers!",
+    "quick_facts": "Sells for 2x Fish base price (or 60g + fish price)",
+    "aliases": []
+  },
+  {
+    "item": "Caviar",
+    "category": "Artisan Goods",
+    "season": "All",
+    "description": "Specialty Aged Roe made exclusively by placing Sturgeon Roe into a Preserves Jar.",
+    "trivia": "One of the items accepted for the Missing Bundle in the abandoned JojaMart!",
+    "quick_facts": "Base sell: 500g (700g w/ Artisan)",
+    "aliases": []
+  },
+  {
+    "item": "Cheese",
+    "category": "Artisan Goods",
+    "season": "All",
+    "description": "Made by placing Cow Milk in a Cheese Press (Large Milk directly yields Gold-quality Cheese!).",
+    "trivia": "Gold-quality Cheese is one of the best cheap healing foods for Skull Cavern runs!",
+    "quick_facts": "Base sell: 230g (Gold: 345g); heals 101-141 Health",
     "aliases": []
   },
   {
@@ -114,6 +151,84 @@
     "aliases": []
   },
   {
+    "item": "Goat Cheese",
+    "category": "Artisan Goods",
+    "season": "All",
+    "description": "Made by placing Goat Milk in a Cheese Press; can be aged to Iridium in a Cask.",
+    "trivia": "Loved by both Leah and Robin!",
+    "quick_facts": "Base sell: 400g (Iridium: 800g / 1,120g w/ Artisan)",
+    "aliases": []
+  },
+  {
+    "item": "Honey",
+    "category": "Artisan Goods",
+    "season": "Spring, Summer, Fall",
+    "description": "Collected from Bee Houses every 4 days; takes on the value of the nearest blooming flower.",
+    "trivia": "Fairy Rose Honey sells for 680g base (952g w/ Artisan) — nearly 7x Wild Honey!",
+    "quick_facts": "Wild Honey: 100g | Fairy Rose Honey: 680g",
+    "aliases": []
+  },
+  {
+    "item": "Mayonnaise",
+    "category": "Artisan Goods",
+    "season": "All",
+    "description": "Made by placing Chicken Eggs in a Mayonnaise Machine (Large Eggs yield Gold Mayonnaise).",
+    "trivia": "In 1.6, you can actually drink Mayonnaise right out of the jar!",
+    "quick_facts": "Base sell: 190g (Gold: 285g)",
+    "aliases": [
+      "mayo"
+    ]
+  },
+  {
+    "item": "Mead",
+    "category": "Artisan Goods",
+    "season": "All",
+    "description": "Brewed by placing any Honey in a Keg for just 10 in-game hours.",
+    "trivia": "Only use Wild Honey for Mead — Flower Honey is worth more unbrewed!",
+    "quick_facts": "Base sell: 300g (420g w/ Artisan); loved by Pam & Willy",
+    "aliases": []
+  },
+  {
+    "item": "Pale Ale",
+    "category": "Artisan Goods",
+    "season": "All",
+    "description": "Brewed from Hops in a Keg in just 1-2 days, offering one of the best gold-per-day Keg returns.",
+    "trivia": "Loved by Pam and sells for 420g with the Artisan profession!",
+    "quick_facts": "Base sell: 300g (420g w/ Artisan); ~1.5 days in Keg",
+    "aliases": []
+  },
+  {
+    "item": "Triple Shot Espresso",
+    "category": "Artisan Goods",
+    "season": "All",
+    "description": "Cooked from 3 Coffees, granting +1 Speed for 4 minutes and 12 seconds.",
+    "trivia": "Stacks with food Speed buffs like Spicy Eel for blazing fast Skull Cavern movement!",
+    "quick_facts": "Recipe: 5,000g at Stardrop Saloon; +1 Speed (4m 12s)",
+    "aliases": [
+      "espresso"
+    ]
+  },
+  {
+    "item": "Truffle Oil",
+    "category": "Artisan Goods",
+    "season": "All",
+    "description": "Pressed from a Truffle in an Oil Maker in 6 in-game hours.",
+    "trivia": "Loved by Harvey and requested by Mayor Lewis in a sneaky quest!",
+    "quick_facts": "Base sell: 1,065g (1,491g w/ Artisan)",
+    "aliases": []
+  },
+  {
+    "item": "Void Mayonnaise",
+    "category": "Artisan Goods",
+    "season": "All",
+    "description": "Dark mayonnaise made from Void Eggs; loved by Krobus and hated by everyone else.",
+    "trivia": "Give one to the Goblin Henchman guarding the Witch's Hut to pass!",
+    "quick_facts": "Base sell: 275g (385g w/ Artisan)",
+    "aliases": [
+      "void mayo"
+    ]
+  },
+  {
     "item": "Wine",
     "category": "Artisan Goods",
     "season": "All",
@@ -123,12 +238,140 @@
     "aliases": []
   },
   {
+    "item": "Fish Pond",
+    "category": "Buildings",
+    "season": "All",
+    "description": "A farm pond built by Robin that breeds fish and produces daily Roe and special items.",
+    "trivia": "Lava Eel, Sturgeon, and Legendary Fish Ponds are the top picks for profit and Caviar!",
+    "quick_facts": "Cost: 5,000g, 200 Stone, 5 Seaweed, 5 Green Algae",
+    "aliases": [
+      "fish ponds"
+    ]
+  },
+  {
+    "item": "Golden Clock",
+    "category": "Buildings",
+    "season": "All",
+    "description": "The ultimate endgame building from the Wizard's Tower that stops farm debris and keeps fences from decaying forever.",
+    "trivia": "Required for 100% Perfection — costs a cool 10,000,000g!",
+    "quick_facts": "Cost: 10,000,000g at Wizard's Tower",
+    "aliases": []
+  },
+  {
     "item": "Greenhouse",
     "category": "Buildings",
     "season": "All",
     "description": "A farm building that lets you grow any season's crops and fruit trees year-round.",
     "trivia": "Unlocked by completing the Pantry bundles in the Community Center (or 35,000g via Joja).",
     "quick_facts": "116 tillable tiles + perimeter space for up to 18 Fruit Trees",
+    "aliases": []
+  },
+  {
+    "item": "Junimo Hut",
+    "category": "Buildings",
+    "season": "All",
+    "description": "A magical farm building from the Wizard's Tower whose Junimos automatically harvest crops within a 17x17 area.",
+    "trivia": "Junimos won't come out on rainy days — and putting a gem inside the hut changes their color!",
+    "quick_facts": "Cost: 20,000g, 200 Stone, 9 Starfruit, 100 Fiber",
+    "aliases": [
+      "junimo huts"
+    ]
+  },
+  {
+    "item": "Shed",
+    "category": "Buildings",
+    "season": "All",
+    "description": "An empty farm building whose interior is much larger than its exterior footprint — ideal for Kegs and Jars.",
+    "trivia": "Upgrading to a Big Shed doubles the interior space to fit 137 Kegs cleanly!",
+    "quick_facts": "Cost: 15,000g + 300 Wood (Big Shed: +20,000g)",
+    "aliases": [
+      "big shed",
+      "sheds"
+    ]
+  },
+  {
+    "item": "Shipping Bin",
+    "category": "Buildings",
+    "season": "All",
+    "description": "Sells any items placed inside overnight; Mayor Lewis collects them while you sleep.",
+    "trivia": "You can buy extra Mini-Shipping Bins or have Robin build additional Shipping Bins anywhere on the farm!",
+    "quick_facts": "Only the last item placed can be pulled back out",
+    "aliases": []
+  },
+  {
+    "item": "Silo",
+    "category": "Buildings",
+    "season": "All",
+    "description": "Stores up to 240 pieces of Hay automatically whenever you scythe Grass on your farm.",
+    "trivia": "Build a Silo BEFORE your first Coop or Barn so cutting grass fills it with free Hay!",
+    "quick_facts": "Cost: 100g, 100 Stone, 10 Clay, 5 Copper Bars",
+    "aliases": [
+      "silos"
+    ]
+  },
+  {
+    "item": "Cheese Cauliflower",
+    "category": "Cooking",
+    "season": "All",
+    "description": "A filling dish cooked from Cauliflower and Cheese.",
+    "trivia": "Loved by Maru — recipe mailed by Pam at 3 hearts!",
+    "quick_facts": "Restores 138 Energy & 62 Health",
+    "aliases": []
+  },
+  {
+    "item": "Lucky Lunch",
+    "category": "Cooking",
+    "season": "All",
+    "description": "A high-luck dish granting +3 Luck for 11 minutes — ideal for Skull Cavern Treasure Rooms.",
+    "trivia": "Cooked from Sea Cucumber, Tortilla, and Blue Jazz.",
+    "quick_facts": "Buffs: +3 Luck (11m 11s)",
+    "aliases": []
+  },
+  {
+    "item": "Magic Rock Candy",
+    "category": "Cooking",
+    "season": "All",
+    "description": "The ultimate buff food in Stardew Valley: +5 Luck, +2 Mining, +5 Defense, +1 Speed, +5 Attack!",
+    "trivia": "Trade 3 Prismatic Shards at the Desert Trader on Thursdays (or donate 90 items to the Museum for 1 free).",
+    "quick_facts": "Buffs: +5 Luck, +1 Speed, +5 Attack/Defense (8m 24s)",
+    "aliases": [
+      "rock candy"
+    ]
+  },
+  {
+    "item": "Pumpkin Soup",
+    "category": "Cooking",
+    "season": "All",
+    "description": "Hearty dish granting +2 Luck and +2 Defense for nearly 8 minutes.",
+    "trivia": "Loved by Sebastian and super easy to cook from Pumpkins & Milk!",
+    "quick_facts": "Buffs: +2 Luck, +2 Defense (7m 41s)",
+    "aliases": []
+  },
+  {
+    "item": "Sashimi",
+    "category": "Cooking",
+    "season": "All",
+    "description": "Simple dish made from any 1 fish; turns cheap Crab Pot fish into easy energy and loved gifts for Sebastian!",
+    "trivia": "Recipe mailed by Linus at 3 hearts.",
+    "quick_facts": "Ingredients: Any 1 Fish; sells for 75g",
+    "aliases": []
+  },
+  {
+    "item": "Seafoam Pudding",
+    "category": "Cooking",
+    "season": "All",
+    "description": "Grants a massive +4 Fishing buff (+5 with Qi Seasoning!), making the fishing bar huge.",
+    "trivia": "Best food for catching Legend, Glacierfish, and Octopus!",
+    "quick_facts": "Buffs: +4 Fishing (3m 30s); made w/ Flounder, Midnight Carp, Squid Ink",
+    "aliases": []
+  },
+  {
+    "item": "Spicy Eel",
+    "category": "Cooking",
+    "season": "All",
+    "description": "The go-to Skull Cavern food granting +1 Luck and +1 Speed for 7 minutes.",
+    "trivia": "Dropped by Serpents in Skull Cavern or traded 1:1 for Rubies at the Desert Trader!",
+    "quick_facts": "Buffs: +1 Luck, +1 Speed (7m); stacks with Espresso",
     "aliases": []
   },
   {
@@ -179,6 +422,7 @@
     "season": "Spring",
     "description": "A spring flower crop that grows in 7 days.",
     "trivia": "It has 6 different colors!",
+    "quick_facts": "Base sell: 50g; 7 days growth (Lucky Lunch ingredient)",
     "aliases": [
       "blue jazz flower"
     ]
@@ -218,6 +462,7 @@
     "season": "Spring",
     "description": "Spring root vegetable with a fast 3-day growth time.",
     "trivia": "You can feed a carrot to your horse to slightly increase its speed for the day!",
+    "quick_facts": "Base sell: 35g; 3 days growth (seeds found in dig spots & crates)",
     "aliases": [
       "carrots"
     ]
@@ -228,6 +473,7 @@
     "season": "Spring",
     "description": "Spring crop that takes 12 days and can form giant crops in a 3x3 grid.",
     "trivia": "It is one of Maru's loved gifts.",
+    "quick_facts": "Base sell: 175g; 12 days growth (can form giant crop)",
     "aliases": [
       "cauliflowers"
     ]
@@ -238,6 +484,7 @@
     "season": "Spring, Summer",
     "description": "Spring and Summer crop that regrows every 2 days and yields 4 beans per harvest.",
     "trivia": "A must-have crop in the Greenhouse — y'know, for Coffee and Triple Shot Espresso.",
+    "quick_facts": "Yields 4 beans every 2 days; 5 beans brew into Coffee in a Keg",
     "aliases": [
       "coffee beans"
     ]
@@ -248,6 +495,7 @@
     "season": "Summer, Fall",
     "description": "A summer and fall crop that grows in 14 days and regrows every 4 days.",
     "trivia": "Put it in the Oil Maker to produce Oil.",
+    "quick_facts": "Base sell: 50g; regrows every 4 days across Summer & Fall",
     "aliases": []
   },
   {
@@ -289,6 +537,7 @@
     "season": "Spring",
     "description": "A Year 2+ spring crop that grows in 4 days with a moderate sell price.",
     "trivia": "You can craft Oil of Garlic after reaching Combat Level 6!",
+    "quick_facts": "Base sell: 60g; 4 days growth (unlocked Year 2 at Pierre's)",
     "aliases": []
   },
   {
@@ -308,6 +557,7 @@
     "season": "Spring",
     "description": "A trellis spring crop that grows in 10 days and regrows every 3 days.",
     "trivia": "Trellis crops cannot be walked through until they wilt.",
+    "quick_facts": "Base sell: 40g; trellis crop, regrows every 3 days",
     "aliases": [
       "green beans"
     ]
@@ -330,6 +580,7 @@
     "season": "Summer",
     "description": "A summer crop that grows in 5 days and regrows every 3 days.",
     "trivia": "Both Mayor Lewis and Shane love Hot Peppers as gifts.",
+    "quick_facts": "Base sell: 40g; regrows every 3 days (loved by Lewis & Shane)",
     "aliases": [
       "hot peppers",
       "pepper",
@@ -342,6 +593,7 @@
     "season": "Spring",
     "description": "A fast-growing 6-day spring vegetable harvested with a scythe.",
     "trivia": "It provides a high amount of Farming XP in the early game.",
+    "quick_facts": "Base sell: 110g; 6 days growth (harvested with scythe)",
     "aliases": []
   },
   {
@@ -350,6 +602,7 @@
     "season": "Summer",
     "description": "A summer crop that grows in 12 days.",
     "trivia": "Can grow into a giant crop when planted in a 3x3 grid.",
+    "quick_facts": "Base sell: 250g; 12 days growth (can form giant crop)",
     "aliases": [
       "melons"
     ]
@@ -360,6 +613,7 @@
     "season": "Spring",
     "description": "Fast-growing 4-day spring crop with no regrowth.",
     "trivia": "Starter seeds given by Mayor Lewis on Day 1.",
+    "quick_facts": "Base sell: 35g; 4 days growth (starter crop, loved by Pam)",
     "aliases": [
       "parsnips"
     ]
@@ -381,6 +635,7 @@
     "season": "Summer",
     "description": "A summer flower that grows in 7 days.",
     "trivia": "Loved by Penny, but hated by almost every other villager.",
+    "quick_facts": "Base sell: 140g; 7 days growth (loved by Penny)",
     "aliases": [
       "poppies"
     ]
@@ -391,6 +646,7 @@
     "season": "Spring",
     "description": "6-day spring crop with a chance to yield extra potatoes on harvest.",
     "trivia": "Higher daily luck increases the chance of producing bonus potatoes.",
+    "quick_facts": "Base sell: 80g; 6 days growth (~25% chance for bonus potato)",
     "aliases": [
       "potatoes"
     ]
@@ -423,6 +679,7 @@
     "season": "Summer",
     "description": "A summer root crop that grows in 6 days.",
     "trivia": "Not the highest profit crop, but essential for cooking recipes like Radish Salad.",
+    "quick_facts": "Base sell: 90g; 6 days growth (used in Radish Salad)",
     "aliases": [
       "radishes"
     ]
@@ -433,6 +690,7 @@
     "season": "Summer",
     "description": "A summer crop that grows in 9 days.",
     "trivia": "Normally unlocked in Year 2, though you can sometimes find seeds at the Traveling Cart in Year 1.",
+    "quick_facts": "Base sell: 260g; 9 days growth (Dye Bundle requirement)",
     "aliases": [
       "red cabbages"
     ]
@@ -443,6 +701,7 @@
     "season": "Spring",
     "description": "13-day spring crop whose seeds are sold at the Oasis in the Calico Desert.",
     "trivia": "Sold by Sandy at the Oasis rather than Pierre.",
+    "quick_facts": "Base sell: 220g; 13 days growth (seeds 100g at Oasis)",
     "aliases": [
       "rhubarbs"
     ]
@@ -476,6 +735,7 @@
     "season": "Summer",
     "description": "A colorful summer flower that grows in 8 days.",
     "trivia": "Loved by Caroline and popular for dyeing because of its variety of colors!",
+    "quick_facts": "Base sell: 90g; 8 days growth (loved by Caroline)",
     "aliases": [
       "summer spangles"
     ]
@@ -486,6 +746,7 @@
     "season": "Summer, Fall",
     "description": "A summer and fall flower crop that grows in 8 days.",
     "trivia": "Drops 0-2 Sunflower Seeds upon harvest which can be replanted.",
+    "quick_facts": "Base sell: 80g; 8 days growth (drops 0-2 seeds on harvest)",
     "aliases": [
       "sunflowers"
     ]
@@ -496,6 +757,7 @@
     "season": "Fall",
     "description": "A 24-day fall crop grown from Rare Seeds bought at the Traveling Cart.",
     "trivia": "Give one to Old Master Cannoli in the Secret Woods for a Stardrop!",
+    "quick_facts": "Base sell: 3,000g; 24 days growth from Rare Seed",
     "aliases": [
       "sweet gem berries"
     ]
@@ -517,6 +779,7 @@
     "season": "Summer",
     "description": "A summer crop that grows in 11 days and regrows every 4 days.",
     "trivia": "Demetrius insists a Tomato is a fruit (even during Robin's cutscene).",
+    "quick_facts": "Base sell: 60g; regrows every 4 days (great for cooking)",
     "aliases": [
       "tomatoes"
     ]
@@ -527,6 +790,7 @@
     "season": "Spring",
     "description": "A 6-day spring flower crop.",
     "trivia": "Loved by Evelyn and comes in 5 different colors.",
+    "quick_facts": "Base sell: 30g; 6 days growth (loved by Evelyn)",
     "aliases": [
       "tulips"
     ]
@@ -537,6 +801,7 @@
     "season": "Spring",
     "description": "Spring crop that grows faster when planted near water; mills into Rice.",
     "trivia": "You can put it in a Preserves Jar to pickle it or in a Keg to make Vinegar.",
+    "quick_facts": "Base sell: 30g; 6 days near water (8 days otherwise)",
     "aliases": [
       "rice",
       "rice shoot"
@@ -548,6 +813,7 @@
     "season": "Summer, Fall",
     "description": "A summer and fall crop that grows in 4 days.",
     "trivia": "Wheat has a chance to drop Hay when harvested with a scythe.",
+    "quick_facts": "Base sell: 25g; 4 days growth (Summer & Fall; drops Hay)",
     "aliases": []
   },
   {
@@ -562,6 +828,41 @@
     ]
   },
   {
+    "item": "Auto-Grabber",
+    "category": "Equipment",
+    "season": "All",
+    "description": "Automatically collects Milk, Wool, Eggs, and Feathers inside a Barn or Coop every morning.",
+    "trivia": "Unlocks at Marnie's Ranch once you reach Farming Level 10 (doesn't collect outdoor Truffles).",
+    "quick_facts": "Cost: 25,000g at Marnie's Ranch (Farming Lv 10)",
+    "aliases": [
+      "auto grabber",
+      "autograbber"
+    ]
+  },
+  {
+    "item": "Auto-Petter",
+    "category": "Equipment",
+    "season": "All",
+    "description": "Automatically pets all animals in a Coop or Barn every morning to maintain friendship and mood.",
+    "trivia": "Joja route players can buy it for 50,000g; Community Center players hunt for it in Skull Cavern Treasure Rooms!",
+    "quick_facts": "Found in Skull Cavern Treasure Rooms or JojaMart (50,000g)",
+    "aliases": [
+      "auto petter",
+      "autopetter"
+    ]
+  },
+  {
+    "item": "Bee House",
+    "category": "Equipment",
+    "season": "All",
+    "description": "Produces Honey every 4 days in Spring, Summer, and Fall (never works indoors or in Winter).",
+    "trivia": "Plant a Fairy Rose within 5 tiles of your Bee Houses for massive passive income!",
+    "quick_facts": "Craft: 40 Wood, 8 Coal, 1 Iron Bar, 1 Maple Syrup",
+    "aliases": [
+      "bee houses"
+    ]
+  },
+  {
     "item": "Cask",
     "category": "Equipment",
     "season": "All",
@@ -570,6 +871,17 @@
     "quick_facts": "Only works inside the Farmhouse Cellar",
     "aliases": [
       "casks"
+    ]
+  },
+  {
+    "item": "Crab Pot",
+    "category": "Equipment",
+    "season": "All",
+    "description": "A passive water trap baited daily to catch shellfish, lobsters, and recyclable trash.",
+    "trivia": "Using the Luremaster profession removes the need to bait Crab Pots entirely!",
+    "quick_facts": "Craft: 40 Wood, 3 Iron Bars (or 1,500g at Willy's)",
+    "aliases": [
+      "crab pots"
     ]
   },
   {
@@ -617,6 +929,28 @@
     ]
   },
   {
+    "item": "Lightning Rod",
+    "category": "Equipment",
+    "season": "All",
+    "description": "Intercepts lightning strikes during storms to protect crops and produce Battery Packs the next day.",
+    "trivia": "Having 15-25 Lightning Rods on your farm ensures plenty of Battery Packs for Iridium Sprinklers!",
+    "quick_facts": "Craft: 1 Iron Bar, 1 Refined Quartz, 5 Bat Wings (Foraging Lv 6)",
+    "aliases": [
+      "lightning rods"
+    ]
+  },
+  {
+    "item": "Oil Maker",
+    "category": "Equipment",
+    "season": "All",
+    "description": "Processes Truffles into Truffle Oil, or Corn/Sunflowers into cooking Oil.",
+    "trivia": "With the Artisan profession, Truffle Oil beats even Iridium Truffles!",
+    "quick_facts": "Craft: 50 Slime, 20 Hardwood, 1 Gold Bar (Farming Lv 8)",
+    "aliases": [
+      "oil makers"
+    ]
+  },
+  {
     "item": "Preserves Jar",
     "category": "Equipment",
     "season": "All",
@@ -637,6 +971,220 @@
     "aliases": [
       "quality sprinklers"
     ]
+  },
+  {
+    "item": "Seed Maker",
+    "category": "Equipment",
+    "season": "All",
+    "description": "Turns any crop into 1-3 packets of seeds (with a small chance for Mixed Seeds or an Ancient Seed!).",
+    "trivia": "Essential for multiplying your first Ancient Fruit or Rare Seed harvest!",
+    "quick_facts": "Craft: 25 Wood, 10 Coal, 1 Gold Bar (Farming Lv 9)",
+    "aliases": [
+      "seed makers"
+    ]
+  },
+  {
+    "item": "Staircase",
+    "category": "Equipment",
+    "season": "All",
+    "description": "Instantly creates a ladder down to the next floor in the Mines or Skull Cavern.",
+    "trivia": "Instead of crafting with 99 Stone, trade Jades at the Desert Trader on Sundays!",
+    "quick_facts": "Craft: 99 Stone (Mining Lv 2) or 1 Jade on Sundays",
+    "aliases": [
+      "staircases"
+    ]
+  },
+  {
+    "item": "Tapper",
+    "category": "Equipment",
+    "season": "All",
+    "description": "Placed on Oak, Maple, or Pine trees to harvest Oak Resin, Maple Syrup, or Pine Tar.",
+    "trivia": "Tap Oak Trees early — you'll need tons of Oak Resin to craft Kegs!",
+    "quick_facts": "Craft: 40 Wood, 2 Copper Bars (Foraging Lv 3)",
+    "aliases": [
+      "tappers",
+      "heavy tapper"
+    ]
+  },
+  {
+    "item": "Desert Festival",
+    "category": "Events",
+    "season": "Spring 15-17",
+    "description": "A 3-day Spring festival in the Calico Desert added in 1.6 with Skull Cavern challenges, villager shops, and Calico Eggs.",
+    "trivia": "Free Bus rides during the festival — and you can grab unique outfits, weapons, and free buffs from the Chef!",
+    "quick_facts": "Dates: Spring 15-17 (requires repaired Bus)",
+    "aliases": []
+  },
+  {
+    "item": "Night Market",
+    "category": "Events",
+    "season": "Winter 15-17",
+    "description": "A 3-night winter festival at the Beach (5pm-2am) with the Deep-Sea Submarine, Mermaid Show, and Traveling Cart.",
+    "trivia": "Click the Mermaid Show shells in order 1-5-4-2-3 to earn a free Pearl!",
+    "quick_facts": "Dates: Winter 15-17, 5pm-2am at the Beach",
+    "aliases": []
+  },
+  {
+    "item": "Angler",
+    "category": "Fish",
+    "season": "Fall",
+    "description": "A Legendary Fish caught north of JojaMart from the wooden plank bridge in Fall.",
+    "trivia": "Considered the easiest of the 5 Legendary Fish to reel in.",
+    "quick_facts": "Location: River north of JojaMart (Fall, Fishing Lv 3)",
+    "aliases": []
+  },
+  {
+    "item": "Catfish",
+    "category": "Fish",
+    "season": "Spring, Fall",
+    "description": "A valuable freshwater fish caught in the River and Secret Woods only when it's raining.",
+    "trivia": "Needed for the River Fish Bundle and one of the best early-game fishing moneymakers!",
+    "quick_facts": "Location: River / Secret Woods (Rain, 6am-12am); 200g base",
+    "aliases": []
+  },
+  {
+    "item": "Crimsonfish",
+    "category": "Fish",
+    "season": "Summer",
+    "description": "A fiery Legendary Fish caught from the eastern beach pier during Summer.",
+    "trivia": "Requires Fishing Level 5 and can be caught in any weather.",
+    "quick_facts": "Location: Beach East Pier (Summer, Fishing Lv 5)",
+    "aliases": []
+  },
+  {
+    "item": "Eel",
+    "category": "Fish",
+    "season": "Spring, Fall",
+    "description": "An ocean fish caught on rainy Spring and Fall evenings (4pm-2am).",
+    "trivia": "Cook it with a Hot Pepper to make Spicy Eel (+1 Luck, +1 Speed)!",
+    "quick_facts": "Location: Ocean (Spring/Fall Rain, 4pm-2am)",
+    "aliases": []
+  },
+  {
+    "item": "Ghostfish",
+    "category": "Fish",
+    "season": "All",
+    "description": "A pale underground fish caught on Mines Floors 20 and 60 (or dropped by Ghosts).",
+    "trivia": "Needed for the Specialty Fish Bundle.",
+    "quick_facts": "Location: Mines Floors 20 & 60 (Any time)",
+    "aliases": []
+  },
+  {
+    "item": "Glacierfish",
+    "category": "Fish",
+    "season": "Winter",
+    "description": "A tough Legendary Fish caught from the southern tip of Arrowhead Island in Cindersap Forest.",
+    "trivia": "Its erratic darting pattern makes it the second-hardest fish in the game after Legend.",
+    "quick_facts": "Location: Cindersap Forest South Tip (Winter, Fishing Lv 6)",
+    "aliases": []
+  },
+  {
+    "item": "Lava Eel",
+    "category": "Fish",
+    "season": "All",
+    "description": "A rare fiery fish hooked on Floor 100 of the Mines or the Volcano Caldera.",
+    "trivia": "Lava Eel Fish Ponds turn the water bright red and produce high-value Roe, Spicy Eel, and Gold Ore!",
+    "quick_facts": "Location: Mines Floor 100 / Volcano Caldera; 700g base",
+    "aliases": []
+  },
+  {
+    "item": "Legend",
+    "category": "Fish",
+    "season": "Spring",
+    "description": "The rarest and hardest Legendary Fish, caught only in the Mountain Lake on rainy Spring days.",
+    "trivia": "Requires Fishing Level 10 (buffs count!) and sells for 5,000g base — or put it in a Fish Pond for Aged Roe!",
+    "quick_facts": "Location: Mountain Lake (Rain, Spring, Fishing Lv 10)",
+    "aliases": []
+  },
+  {
+    "item": "Midnight Carp",
+    "category": "Fish",
+    "season": "Fall, Winter",
+    "description": "A late-night freshwater fish caught from 10pm-2am in the Mountain Lake and Forest Pond.",
+    "trivia": "Essential ingredient for Seafoam Pudding (+4 Fishing)!",
+    "quick_facts": "Location: Mountain Lake / Forest Pond (Fall/Winter, 10pm-2am)",
+    "aliases": []
+  },
+  {
+    "item": "Mutant Carp",
+    "category": "Fish",
+    "season": "All",
+    "description": "A radioactive Legendary Fish caught inside the Sewers in any season or weather.",
+    "trivia": "You only need the Rusty Key (60 Museum donations) to enter the Sewers and catch it.",
+    "quick_facts": "Location: The Sewers (Any season, any weather)",
+    "aliases": []
+  },
+  {
+    "item": "Octopus",
+    "category": "Fish",
+    "season": "Summer",
+    "description": "One of the hardest non-legendary fish, caught in the Ocean on Summer mornings (6am-1pm).",
+    "trivia": "Produces Omni Geodes when kept in a Fish Pond!",
+    "quick_facts": "Location: Ocean (Summer, 6am-1pm); 150g base",
+    "aliases": []
+  },
+  {
+    "item": "Pufferfish",
+    "category": "Fish",
+    "season": "Summer",
+    "description": "A spiky ocean fish caught on sunny Summer afternoons (12pm-4pm) or year-round on Ginger Island.",
+    "trivia": "Needed for the Specialty Fish Bundle and loved by Abigail!",
+    "quick_facts": "Location: Ocean (Sunny Summer, 12pm-4pm); 200g base",
+    "aliases": []
+  },
+  {
+    "item": "Sandfish",
+    "category": "Fish",
+    "season": "All",
+    "description": "A desert fish caught in the Calico Desert pond any season from 6am-8pm.",
+    "trivia": "Loved by Penny and needed for the Specialty Fish Bundle.",
+    "quick_facts": "Location: Calico Desert Pond (6am-8pm)",
+    "aliases": []
+  },
+  {
+    "item": "Sturgeon",
+    "category": "Fish",
+    "season": "Summer, Winter",
+    "description": "A large Mountain Lake fish whose Roe ages into Caviar in a Preserves Jar.",
+    "trivia": "Putting a Sturgeon in a Fish Pond is the only way to produce Caviar for the Missing Bundle!",
+    "quick_facts": "Location: Mountain Lake (Summer/Winter, 6am-7pm); 200g base",
+    "aliases": []
+  },
+  {
+    "item": "Super Cucumber",
+    "category": "Fish",
+    "season": "Summer, Fall",
+    "description": "A glowing purple ocean fish caught at night (6pm-2am) during Summer and Fall.",
+    "trivia": "Drop one in the hidden box behind Clint's Blacksmith shop for a secret statue!",
+    "quick_facts": "Location: Ocean (Summer/Fall, 6pm-2am); 250g base",
+    "aliases": []
+  },
+  {
+    "item": "Tiger Trout",
+    "category": "Fish",
+    "season": "Fall, Winter",
+    "description": "A hybrid river fish caught in Fall and Winter (6am-7pm).",
+    "trivia": "In real life (and in-game Fish Ponds!), Tiger Trout are sterile and cannot reproduce.",
+    "quick_facts": "Location: River (Fall/Winter, 6am-7pm); 150g base",
+    "aliases": []
+  },
+  {
+    "item": "Walleye",
+    "category": "Fish",
+    "season": "Fall",
+    "description": "A nocturnal fish caught in rivers, lakes, and forest ponds during Fall rain (12pm-2am).",
+    "trivia": "Easy to miss in Year 1 if you forget to fish on a rainy Fall afternoon — needed for Night Fishing Bundle!",
+    "quick_facts": "Location: River/Lake/Pond (Fall Rain, 12pm-2am)",
+    "aliases": []
+  },
+  {
+    "item": "Woodskip",
+    "category": "Fish",
+    "season": "All",
+    "description": "A shy forest fish caught in the Secret Woods pond (or Forest Farm) in any season.",
+    "trivia": "Needed for the Specialty Fish Bundle — requires a Steel Axe to enter the Secret Woods.",
+    "quick_facts": "Location: Secret Woods Pond (Any season/weather)",
+    "aliases": []
   },
   {
     "item": "Coconut",
@@ -771,6 +1319,39 @@
     ]
   },
   {
+    "item": "Golden Walnut",
+    "category": "Items",
+    "season": "All",
+    "description": "Hidden collectibles found across Ginger Island used to unlock island upgrades and Qi's Walnut Room.",
+    "trivia": "There are 130 Golden Walnuts total — ask the parrot in Leo's hut for hints on missing ones!",
+    "quick_facts": "100 Golden Walnuts unlocks Qi's Walnut Room",
+    "aliases": [
+      "golden walnuts"
+    ]
+  },
+  {
+    "item": "Qi Gem",
+    "category": "Items",
+    "season": "All",
+    "description": "Endgame currency earned from Mr. Qi's weekly special orders in Qi's Walnut Room.",
+    "trivia": "Spent on powerful upgrades like Key to the Town, Horse Flute, and Galaxy Souls!",
+    "quick_facts": "Earned in Qi's Walnut Room on Ginger Island",
+    "aliases": [
+      "qi gems"
+    ]
+  },
+  {
+    "item": "Rabbit's Foot",
+    "category": "Items",
+    "season": "All",
+    "description": "A rare drop from happy Rabbits (or Serpents in Skull Cavern), loved by every villager except Penny.",
+    "trivia": "Carry one in your inventory to trigger the peaceful outcome of the group 10-heart events!",
+    "quick_facts": "Base sell: 565g; universally loved (except Penny)",
+    "aliases": [
+      "rabbits foot"
+    ]
+  },
+  {
     "item": "Rare Seed",
     "category": "Items",
     "season": "Fall",
@@ -787,9 +1368,59 @@
     "season": "All",
     "description": "A mysterious fruit that permanently increases your maximum energy by 34 points.",
     "trivia": "There are 7 Stardrops total in the game, and eating one references your chosen \"Favorite Thing\" from character creation.",
+    "quick_facts": "7 total in-game; permanently adds +34 Max Energy each",
     "aliases": [
       "stardrops"
     ]
+  },
+  {
+    "item": "Void Egg",
+    "category": "Items",
+    "season": "All",
+    "description": "A dark speckled egg laid by Void Chickens (or triggered by the Witch random event).",
+    "trivia": "Hatch your first Void Egg in an Incubator to raise a Void Chicken — loved by Sebastian & Krobus!",
+    "quick_facts": "Base sell: 65g; bought from Krobus for 5,000g",
+    "aliases": [
+      "void eggs"
+    ]
+  },
+  {
+    "item": "Calico Desert",
+    "category": "Locations",
+    "season": "All",
+    "description": "A sunny desert region accessed by Bus, featuring the Oasis, Desert Trader, Three Pillars, and Skull Cavern.",
+    "trivia": "Repair the Bus via the Vault Bundles (42,500g total) — tickets cost 500g (or free with Desert Obelisk).",
+    "quick_facts": "Home to Sandy, Desert Trader & Skull Cavern",
+    "aliases": [
+      "desert"
+    ]
+  },
+  {
+    "item": "Community Center",
+    "category": "Locations",
+    "season": "All",
+    "description": "Pelican Town's historic hall restored by completing 6 Junimo bundle rooms — unlocking the Greenhouse, Bus, Minecarts, and Quarry.",
+    "trivia": "Finishing it unlocks the Movie Theater quest and Willy's Boat to Ginger Island!",
+    "quick_facts": "6 Rooms: Crafts, Pantry, Fish Tank, Boiler, Bulletin, Vault",
+    "aliases": []
+  },
+  {
+    "item": "Ginger Island",
+    "category": "Locations",
+    "season": "All",
+    "description": "A tropical endgame island with a year-round farm, Volcano Dungeon, Golden Walnuts, and Qi's Walnut Room.",
+    "trivia": "Unlocked by repairing Willy's Boat behind his Fish Shop after completing the Community Center (or Joja).",
+    "quick_facts": "Needs: 200 Hardwood, 5 Battery Packs, 5 Iridium Bars",
+    "aliases": []
+  },
+  {
+    "item": "Secret Woods",
+    "category": "Locations",
+    "season": "All",
+    "description": "A hidden forest west of the Wizard's Tower with 6 daily respawning Hardwood stumps, Slimes, and Old Master Cannoli.",
+    "trivia": "Give Old Master Cannoli a Sweet Gem Berry for a permanent Stardrop!",
+    "quick_facts": "Requires Steel Axe to break the blocking Large Log",
+    "aliases": []
   },
   {
     "item": "Skull Cavern",
@@ -801,13 +1432,89 @@
     "aliases": []
   },
   {
+    "item": "The Sewers",
+    "category": "Locations",
+    "season": "All",
+    "description": "An underground waterway beneath Pelican Town housing Krobus's Shop, the Statue of Uncertainty, and the Mutant Carp.",
+    "trivia": "Unlocked with the Rusty Key after donating 60 items to the Museum!",
+    "quick_facts": "Home to Krobus & Mutant Carp",
+    "aliases": [
+      "sewers"
+    ]
+  },
+  {
+    "item": "Amethyst",
+    "category": "Minerals",
+    "season": "All",
+    "description": "A purple crystal found early in the Mines (Floors 1+).",
+    "trivia": "The easiest loved gift for Abigail, Emily, Clint, and Dwarf!",
+    "quick_facts": "Base sell: 100g",
+    "aliases": [
+      "amethysts"
+    ]
+  },
+  {
+    "item": "Diamond",
+    "category": "Minerals",
+    "season": "All",
+    "description": "A precious gem mined from Diamond Nodes (Mines Floor 50+) and duplicated in Crystalariums every 5 days.",
+    "trivia": "Loved by 8 different villagers including Krobus, Marnie, Maru, Penny, and Willy!",
+    "quick_facts": "Base sell: 750g (975g w/ Gemologist)",
+    "aliases": [
+      "diamonds"
+    ]
+  },
+  {
+    "item": "Emerald",
+    "category": "Minerals",
+    "season": "All",
+    "description": "A bright green gem found in Mines Floors 80+ and Skull Cavern.",
+    "trivia": "Loved by Penny, Emily, Clint, and Dwarf — also adds Speed when forged onto weapons!",
+    "quick_facts": "Base sell: 250g",
+    "aliases": [
+      "emeralds"
+    ]
+  },
+  {
+    "item": "Jade",
+    "category": "Minerals",
+    "season": "All",
+    "description": "A green gem duplicated in Crystalariums every 1.6 days.",
+    "trivia": "Trade 1 Jade for 1 Staircase at the Desert Trader every Sunday — the #1 Skull Cavern strategy!",
+    "quick_facts": "Sunday Desert Trader: 1 Jade = 1 Staircase",
+    "aliases": []
+  },
+  {
     "item": "Prismatic Shard",
     "category": "Minerals",
     "season": "All",
     "description": "One of the rarest items in Stardew Valley, found in Mystic Stones, Omni Geodes, and Skull Cavern.",
     "trivia": "Hold your first Prismatic Shard in the center of the Three Pillars in the Calico Desert instead of donating it to Gunther!",
+    "quick_facts": "Trade at Desert Three Pillars for Galaxy Sword; universally loved gift (except Haley)",
     "aliases": [
       "prismatic shards"
+    ]
+  },
+  {
+    "item": "Ruby",
+    "category": "Minerals",
+    "season": "All",
+    "description": "A red gem traded at the Desert Trader for Spicy Eel (+1 Luck, +1 Speed).",
+    "trivia": "Putting a few Rubies in Crystalariums gives you infinite Spicy Eel!",
+    "quick_facts": "Desert Trader: 1 Ruby = 1 Spicy Eel",
+    "aliases": [
+      "rubies"
+    ]
+  },
+  {
+    "item": "Battery Pack",
+    "category": "Resources",
+    "season": "All",
+    "description": "Generated by Lightning Rods after thunderstorms or Solar Panels in sunny weather.",
+    "trivia": "Needed for Iridium Sprinklers, Crystalariums, and repairing Willy's Boat to Ginger Island!",
+    "quick_facts": "Base sell: 500g; loved by Maru",
+    "aliases": [
+      "battery packs"
     ]
   },
   {
@@ -820,12 +1527,142 @@
     "aliases": []
   },
   {
+    "item": "Iridium Bar",
+    "category": "Resources",
+    "season": "All",
+    "description": "Smelted from 5 Iridium Ore and 1 Coal in a Furnace — the endgame crafting metal.",
+    "trivia": "Needed for Iridium Tools, Iridium Sprinklers, Crystalariums, and Willy's Boat!",
+    "quick_facts": "Base sell: 1,000g (1,500g w/ Blacksmith)",
+    "aliases": [
+      "iridium bars"
+    ]
+  },
+  {
+    "item": "Iridium Ore",
+    "category": "Resources",
+    "season": "All",
+    "description": "Rare purple ore mined in Skull Cavern (especially deep floors) or given daily by the Statue of Perfection.",
+    "trivia": "Passing Grandpa's Evaluation (4 candles) rewards the Statue of Perfection for free daily Iridium Ore!",
+    "quick_facts": "5 Iridium Ore + 1 Coal = 1 Iridium Bar",
+    "aliases": []
+  },
+  {
+    "item": "Oak Resin",
+    "category": "Resources",
+    "season": "All",
+    "description": "Harvested from a Tapped Oak Tree every 7-8 days.",
+    "trivia": "Every Keg requires 1 Oak Resin — start tapping Oak Trees in Spring/Summer Year 1!",
+    "quick_facts": "Base sell: 150g; key Keg ingredient",
+    "aliases": []
+  },
+  {
     "item": "Wood",
     "category": "Resources",
     "season": "All",
     "description": "A core crafting and building resource chopped from trees and branches.",
     "trivia": "Robin sells Wood for 10g in Year 1 and 50g in Year 2+.",
     "quick_facts": "Used in almost every farm building and crafting recipe",
+    "aliases": []
+  },
+  {
+    "item": "Burglar's Ring",
+    "category": "Rings",
+    "season": "All",
+    "description": "Doubles monster loot rolls — effectively giving you way more Prismatic Shards, Coal, and Spicy Eel.",
+    "trivia": "Unlocked from Gil at the Adventurer's Guild after slaying 500 Dust Sprites!",
+    "quick_facts": "Reward: Slay 500 Dust Sprites (Monster Eradication)",
+    "aliases": [
+      "burglars ring"
+    ]
+  },
+  {
+    "item": "Iridium Band",
+    "category": "Rings",
+    "season": "All",
+    "description": "A powerhouse ring combining Glow, Magnet, and +10% Attack Damage in a single slot.",
+    "trivia": "Can be combined with another ring (like Slime Charmer or Burglar's Ring) at the Volcano Forge!",
+    "quick_facts": "Craft: 5 Iridium Bars, 50 Solar Essence, 50 Void Essence (Combat Lv 9)",
+    "aliases": []
+  },
+  {
+    "item": "Lucky Ring",
+    "category": "Rings",
+    "season": "All",
+    "description": "Grants a permanent +1 Luck boost while worn.",
+    "trivia": "Found by panning shimmering spots on Ginger Island or breaking crates in Skull Cavern!",
+    "quick_facts": "Effect: +1 Luck (stacks if combined or worn twice)",
+    "aliases": []
+  },
+  {
+    "item": "Napalm Ring",
+    "category": "Rings",
+    "season": "All",
+    "description": "Causes defeated monsters to explode, blowing up nearby rocks and saving Bombs in Skull Cavern.",
+    "trivia": "Unlocked from Gil after slaying 250 Serpents!",
+    "quick_facts": "Reward: Slay 250 Serpents (Monster Eradication)",
+    "aliases": []
+  },
+  {
+    "item": "Slime Charmer Ring",
+    "category": "Rings",
+    "season": "All",
+    "description": "Makes you 100% immune to all Slime damage and slow debuffs.",
+    "trivia": "Huge lifesaver in Skull Cavern and the Slime Hutch — unlocked after slaying 1,000 Slimes!",
+    "quick_facts": "Reward: Slay 1,000 Slimes (Monster Eradication)",
+    "aliases": []
+  },
+  {
+    "item": "Axe",
+    "category": "Tools",
+    "season": "All",
+    "description": "Chops trees, stumps, and logs; Steel Axe unlocks the Secret Woods!",
+    "trivia": "Upgrading to Steel Axe early gives you daily renewable Hardwood from the Secret Woods.",
+    "quick_facts": "Steel Axe breaks Large Stumps; Gold/Iridium breaks Large Logs faster",
+    "aliases": []
+  },
+  {
+    "item": "Horse Flute",
+    "category": "Tools",
+    "season": "All",
+    "description": "An endgame flute that summons your Horse to your location anywhere outdoors — even on Ginger Island!",
+    "trivia": "Purchased from Qi's Walnut Room for 50 Qi Gems.",
+    "quick_facts": "Cost: 50 Qi Gems at Qi's Walnut Room",
+    "aliases": []
+  },
+  {
+    "item": "Iridium Rod",
+    "category": "Tools",
+    "season": "All",
+    "description": "The top-tier fishing rod sold by Willy at Fishing Level 6, supporting both Bait and Tackle.",
+    "trivia": "Pair it with a Trap Bobber to catch Legendary Fish way more easily!",
+    "quick_facts": "Cost: 7,500g at Fish Shop (Fishing Lv 6)",
+    "aliases": []
+  },
+  {
+    "item": "Pickaxe",
+    "category": "Tools",
+    "season": "All",
+    "description": "Breaks rocks, ore nodes, and boulders; higher tiers break mine stones in fewer hits.",
+    "trivia": "You need at least a Steel Pickaxe to clear the boulder blocking the Dwarf in the Mines!",
+    "quick_facts": "Upgrades at Clint's Blacksmith (takes 2 days)",
+    "aliases": []
+  },
+  {
+    "item": "Return Scepter",
+    "category": "Tools",
+    "season": "All",
+    "description": "An endgame golden wand sold by Krobus that teleports you straight to your farmhouse front door.",
+    "trivia": "Costs 2,000,000g — expensive, but lets you mine in Skull Cavern until 1:50 AM safely!",
+    "quick_facts": "Cost: 2,000,000g at Krobus's Shop (unlimited uses)",
+    "aliases": []
+  },
+  {
+    "item": "Watering Can",
+    "category": "Tools",
+    "season": "All",
+    "description": "Waters crops; upgrading it lets you hold the button to water up to 18 tiles (3x6) at once.",
+    "trivia": "Always check the TV weather forecast and upgrade it the day before rain so you don't miss a day!",
+    "quick_facts": "Upgrades: Copper (3), Steel (5), Gold (3x3), Iridium (3x6)",
     "aliases": []
   },
   {
@@ -867,6 +1704,24 @@
     "aliases": []
   },
   {
+    "item": "Demetrius",
+    "category": "Villagers",
+    "season": "Summer 19",
+    "description": "A local scientist studying the valley's wildlife, married to Robin and father to Maru.",
+    "trivia": "He visits your farm once you earn 25,000g to set up either the Fruit Bat Cave or Mushroom Cave.",
+    "quick_facts": "Loved Gifts: Bean Hotpot, Ice Cream, Rice Pudding, Strawberry",
+    "aliases": []
+  },
+  {
+    "item": "Dwarf",
+    "category": "Villagers",
+    "season": "Summer 22",
+    "description": "A mysterious merchant living behind a breakable rock wall in the Mines entrance.",
+    "trivia": "You need all 4 Dwarf Scrolls donated to the Museum to understand Dwarvish and shop from them!",
+    "quick_facts": "Loved Gifts: Amethyst, Aquamarine, Emerald, Jade, Lava Eel, Lemon Stone, Omni Geode, Ruby, Topaz",
+    "aliases": []
+  },
+  {
     "item": "Elliott",
     "category": "Villagers",
     "season": "Fall 5",
@@ -884,6 +1739,24 @@
     "description": "Works at the Stardrop Saloon and loves sewing, gemstones, and crystal energy.",
     "trivia": "At the Desert Festival, she may mention wishing she could visit her friend Sandy even while standing right near her.",
     "quick_facts": "Loved Gifts: Amethyst, Aquamarine, Cloth, Emerald, Jade, Ruby, Survival Burger, Topaz, Wool",
+    "aliases": []
+  },
+  {
+    "item": "Evelyn",
+    "category": "Villagers",
+    "season": "Winter 20",
+    "description": "Alex's warm-hearted grandmother who tends Pelican Town's public flower beds.",
+    "trivia": "Reach 4 hearts with Evelyn to get the Garden Pot and Cookie recipes!",
+    "quick_facts": "Loved Gifts: Beet, Chocolate Cake, Diamond, Fairy Rose, Stuffing, Tulip",
+    "aliases": []
+  },
+  {
+    "item": "George",
+    "category": "Villagers",
+    "season": "Fall 24",
+    "description": "Evelyn's gruff but caring husband who loves watching TV and eating Leeks.",
+    "trivia": "He lost the use of his legs in a coal mining accident years before you arrived.",
+    "quick_facts": "Loved Gifts: Fried Mushroom, Leek",
     "aliases": []
   },
   {
@@ -914,6 +1787,33 @@
     "aliases": []
   },
   {
+    "item": "Jas",
+    "category": "Villagers",
+    "season": "Summer 4",
+    "description": "A shy young girl living with her Aunt Marnie and godfather Shane at Marnie's Ranch.",
+    "trivia": "She is tutored by Penny at the Museum alongside her best friend Vincent.",
+    "quick_facts": "Loved Gifts: Fairy Rose, Pink Cake, Plum Pudding",
+    "aliases": []
+  },
+  {
+    "item": "Jodi",
+    "category": "Villagers",
+    "season": "Fall 11",
+    "description": "Sam and Vincent's devoted mother living at 1 Willow Lane.",
+    "trivia": "At 4 hearts she invites you over for dinner and asks you to bring a Largemouth Bass!",
+    "quick_facts": "Loved Gifts: Chocolate Cake, Crispy Bass, Diamond, Eggplant Parmesan, Fried Eel, Pancakes, Rhubarb Pie, Vegetable Medley",
+    "aliases": []
+  },
+  {
+    "item": "Kent",
+    "category": "Villagers",
+    "season": "Spring 4",
+    "description": "Jodi's husband and Sam & Vincent's father who returns to Pelican Town on Year 2 Day 1.",
+    "trivia": "He sometimes mails you Bombs and Mega Bombs he found sitting in his shed!",
+    "quick_facts": "Loved Gifts: Fiddlehead Risotto, Roasted Hazelnuts",
+    "aliases": []
+  },
+  {
     "item": "Krobus",
     "category": "Villagers",
     "season": "Winter 1",
@@ -929,6 +1829,15 @@
     "description": "A nature-loving sculptor living in a cottage south of Marnie's Ranch.",
     "trivia": "Leah is left-handed, which you can spot in her sculpting and drawing animations.",
     "quick_facts": "Loved Gifts: Goat Cheese, Poppyseed Muffin, Salad, Stir Fry, Truffle, Vegetable Medley, Wine",
+    "aliases": []
+  },
+  {
+    "item": "Leo",
+    "category": "Villagers",
+    "season": "Summer 26",
+    "description": "A young boy raised by parrots on Ginger Island who can eventually move to Pelican Town.",
+    "trivia": "Once you reach 6 hearts, Linus and Willy help welcome Leo into the valley!",
+    "quick_facts": "Loved Gifts: Duck Feather, Mango, Ostrich Egg, Poi",
     "aliases": []
   },
   {
@@ -968,6 +1877,17 @@
     "trivia": "In her 10-heart event, Maru reveals her sentient robot creation named MarILDA.",
     "quick_facts": "Loved Gifts: Battery Pack, Cauliflower, Cheese Cauliflower, Diamond, Gold Bar, Iridium Bar, Pepper Poppers, Rhubarb Pie, Strawberry",
     "aliases": []
+  },
+  {
+    "item": "Mr. Qi",
+    "category": "Villagers",
+    "season": "All",
+    "description": "An enigmatic figure running the Casino in the Oasis and Qi's Walnut Room on Ginger Island.",
+    "trivia": "His special orders reward Qi Gems used to buy endgame upgrades like the Horse Flute and Junimo Chest.",
+    "quick_facts": "Location: Calico Desert Casino & Ginger Island Walnut Room",
+    "aliases": [
+      "qi"
+    ]
   },
   {
     "item": "Pam",
@@ -1046,6 +1966,15 @@
     "aliases": []
   },
   {
+    "item": "Vincent",
+    "category": "Villagers",
+    "season": "Spring 10",
+    "description": "Sam's energetic little brother who dreams of growing up to be just like him.",
+    "trivia": "At 8 hearts with both Jas and Vincent, you unlock the Spring Onion Mastery perk (5x sell price)!",
+    "quick_facts": "Loved Gifts: Cranberry Candy, Ginger Ale, Grape, Pink Cake, Snail",
+    "aliases": []
+  },
+  {
     "item": "Willy",
     "category": "Villagers",
     "season": "Summer 24",
@@ -1071,6 +2000,16 @@
     "season": "All",
     "description": "A powerful Level 13 sword obtained by bringing a Prismatic Shard to the Three Pillars in the Calico Desert.",
     "trivia": "Once unlocked, you can buy the Galaxy Hammer and Galaxy Dagger from the Adventurer's Guild.",
+    "quick_facts": "60-80 damage, +4 Speed; unlocks Galaxy Hammer & Dagger at Adventurer's Guild",
+    "aliases": []
+  },
+  {
+    "item": "Infinity Blade",
+    "category": "Weapons",
+    "season": "All",
+    "description": "The strongest sword in Stardew Valley, forged by combining the Galaxy Sword with 3 Galaxy Souls.",
+    "trivia": "Deals 80-100 damage with +4 Speed and +2 Defense!",
+    "quick_facts": "Forged at Volcano Forge: Galaxy Sword + 3 Galaxy Souls + 60 Cinder Shards",
     "aliases": []
   }
 ]
