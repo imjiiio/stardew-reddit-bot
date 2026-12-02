@@ -96,7 +96,7 @@ def build_item_reply(
 
     footer = (
         "\n\n---\n"
-        f"^(Stardew Bot · Use [[Item]] · [GitHub]({repo_url}) · Reply !optout to opt out)"
+        f"^(Stardew Bot · Summon me in any comment with [[Item Name]], e.g. [[Starfruit]] · [GitHub]({repo_url}) · Reply !optout to opt out)"
     )
     return FormattedReply(
         markdown=body + footer,
