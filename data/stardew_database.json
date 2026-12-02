@@ -105,6 +105,42 @@
     "aliases": []
   },
   {
+    "item": "Coffee",
+    "category": "Artisan Goods",
+    "season": "All",
+    "description": "A beverage brewed from 5 Coffee Beans in a Keg that grants +1 Speed for 1m 23s.",
+    "trivia": "Cook 3 Coffees into Triple Shot Espresso for 3x the duration!",
+    "quick_facts": "Brew time: 2 in-game hours in a Keg",
+    "aliases": []
+  },
+  {
+    "item": "Wine",
+    "category": "Artisan Goods",
+    "season": "All",
+    "description": "Produced by placing any fruit into a Keg for ~7 days, selling for 3x the fruit's base price.",
+    "trivia": "Starfruit and Ancient Fruit Wine are the gold standard of late-game profit.",
+    "quick_facts": "Sells for 3x fruit base price (+40% with Artisan profession)",
+    "aliases": []
+  },
+  {
+    "item": "Greenhouse",
+    "category": "Buildings",
+    "season": "All",
+    "description": "A farm building that lets you grow any season's crops and fruit trees year-round.",
+    "trivia": "Unlocked by completing the Pantry bundles in the Community Center (or 35,000g via Joja).",
+    "quick_facts": "116 tillable tiles + perimeter space for up to 18 Fruit Trees",
+    "aliases": []
+  },
+  {
+    "item": "Amaranth",
+    "category": "Crops",
+    "season": "Fall",
+    "description": "A 7-day fall grain harvested with a scythe.",
+    "trivia": "Marnie requests one in the Cow's Delight quest.",
+    "quick_facts": "Base sell: 150g; 7 days growth",
+    "aliases": []
+  },
+  {
     "item": "Ancient Fruit",
     "category": "Crops",
     "season": "Spring, Summer, Fall",
@@ -113,6 +149,28 @@
     "quick_facts": "Base sell: 550g (Wine: 1,650g / 2,310g w/ Artisan); regrows every 7 days",
     "aliases": [
       "ancient fruits"
+    ]
+  },
+  {
+    "item": "Artichoke",
+    "category": "Crops",
+    "season": "Fall",
+    "description": "A Year 2+ 8-day fall vegetable.",
+    "trivia": "Used in Artichoke Dip and Super Meal.",
+    "quick_facts": "Base sell: 160g; 8 days growth",
+    "aliases": [
+      "artichokes"
+    ]
+  },
+  {
+    "item": "Beet",
+    "category": "Crops",
+    "season": "Fall",
+    "description": "A 6-day fall root crop whose seeds are sold at the Oasis.",
+    "trivia": "Can be milled into Sugar.",
+    "quick_facts": "Base sell: 100g; 6 days growth",
+    "aliases": [
+      "beets"
     ]
   },
   {
@@ -135,6 +193,24 @@
     "aliases": [
       "blueberries"
     ]
+  },
+  {
+    "item": "Bok Choy",
+    "category": "Crops",
+    "season": "Fall",
+    "description": "A fast 4-day fall leafy vegetable.",
+    "trivia": "Great for quick fall Farming XP.",
+    "quick_facts": "Base sell: 80g; 4 days growth",
+    "aliases": []
+  },
+  {
+    "item": "Broccoli",
+    "category": "Crops",
+    "season": "Fall",
+    "description": "An 8-day fall crop grown from Broccoli Seeds found in dig spots and crates.",
+    "trivia": "Regrows every 4 days and gives strong energy when eaten.",
+    "quick_facts": "Base sell: 70g; regrows every 4 days",
+    "aliases": []
   },
   {
     "item": "Carrot",
@@ -175,12 +251,56 @@
     "aliases": []
   },
   {
+    "item": "Cranberries",
+    "category": "Crops",
+    "season": "Fall",
+    "description": "A 7-day fall crop that yields 2 berries per harvest and regrows every 5 days.",
+    "trivia": "One of the highest-profit fall crops without needing Kegs.",
+    "quick_facts": "Base sell: 75g x 2 per harvest; regrows every 5 days",
+    "aliases": [
+      "cranberry"
+    ]
+  },
+  {
+    "item": "Eggplant",
+    "category": "Crops",
+    "season": "Fall",
+    "description": "A 5-day fall crop that regrows every 5 days.",
+    "trivia": "Used to cook Eggplant Parmesan for a Defense & Mining buff.",
+    "quick_facts": "Base sell: 60g; regrows every 5 days",
+    "aliases": [
+      "eggplants"
+    ]
+  },
+  {
+    "item": "Fairy Rose",
+    "category": "Crops",
+    "season": "Fall",
+    "description": "A 12-day fall flower that produces the most valuable Honey in the game.",
+    "trivia": "Place Bee Houses near a blooming Fairy Rose on Ginger Island for year-round Fairy Rose Honey!",
+    "quick_facts": "Fairy Rose Honey sells for 680g (952g w/ Artisan)",
+    "aliases": [
+      "fairy roses"
+    ]
+  },
+  {
     "item": "Garlic",
     "category": "Crops",
     "season": "Spring",
     "description": "A Year 2+ spring crop that grows in 4 days with a moderate sell price.",
     "trivia": "You can craft Oil of Garlic after reaching Combat Level 6!",
     "aliases": []
+  },
+  {
+    "item": "Grape",
+    "category": "Crops",
+    "season": "Fall",
+    "description": "A 10-day trellis fall crop that regrows every 3 days (also foraged in Summer).",
+    "trivia": "Vincent loves Grapes as a gift.",
+    "quick_facts": "Base sell: 80g; regrows every 3 days",
+    "aliases": [
+      "grapes"
+    ]
   },
   {
     "item": "Green Bean",
@@ -245,6 +365,17 @@
     ]
   },
   {
+    "item": "Pineapple",
+    "category": "Crops",
+    "season": "Summer",
+    "description": "A 14-day tropical crop (year-round on Ginger Island) that regrows every 7 days.",
+    "trivia": "Loved by Leo and super profitable in Kegs or Dehydrators.",
+    "quick_facts": "Base sell: 300g; regrows every 7 days",
+    "aliases": [
+      "pineapples"
+    ]
+  },
+  {
     "item": "Poppy",
     "category": "Crops",
     "season": "Summer",
@@ -262,6 +393,28 @@
     "trivia": "Higher daily luck increases the chance of producing bonus potatoes.",
     "aliases": [
       "potatoes"
+    ]
+  },
+  {
+    "item": "Powdermelon",
+    "category": "Crops",
+    "season": "Winter",
+    "description": "A 7-day winter crop that can grow into a giant crop in a 3x3 grid.",
+    "trivia": "Added in Stardew Valley 1.6 as a true winter crop!",
+    "quick_facts": "Base sell: 60g; 7 days growth",
+    "aliases": [
+      "powdermelons"
+    ]
+  },
+  {
+    "item": "Pumpkin",
+    "category": "Crops",
+    "season": "Fall",
+    "description": "A high-value 13-day fall crop that can form giant crops in a 3x3 grid.",
+    "trivia": "Loved by Abigail, Krobus, and Willy.",
+    "quick_facts": "Base sell: 320g (Juice/Pickles: great in Preserves Jars)",
+    "aliases": [
+      "pumpkins"
     ]
   },
   {
@@ -348,6 +501,17 @@
     ]
   },
   {
+    "item": "Taro Root",
+    "category": "Crops",
+    "season": "Summer",
+    "description": "A tropical root crop that grows in 7 days when planted near water (10 days otherwise).",
+    "trivia": "Planting near the Ginger Island river waters it automatically!",
+    "quick_facts": "Base sell: 100g; auto-waters near rivers",
+    "aliases": [
+      "taro"
+    ]
+  },
+  {
     "item": "Tomato",
     "category": "Crops",
     "season": "Summer",
@@ -387,6 +551,237 @@
     "aliases": []
   },
   {
+    "item": "Yam",
+    "category": "Crops",
+    "season": "Fall",
+    "description": "A 10-day fall root crop.",
+    "trivia": "Linus loves Yams as a gift.",
+    "quick_facts": "Base sell: 160g; 10 days growth",
+    "aliases": [
+      "yams"
+    ]
+  },
+  {
+    "item": "Cask",
+    "category": "Equipment",
+    "season": "All",
+    "description": "Ages Wine and Cheese inside the Farmhouse Cellar up to Iridium quality (2x sell price).",
+    "trivia": "Starfruit Wine takes 2 full seasons (56 days) to reach Iridium quality.",
+    "quick_facts": "Only works inside the Farmhouse Cellar",
+    "aliases": [
+      "casks"
+    ]
+  },
+  {
+    "item": "Crystalarium",
+    "category": "Equipment",
+    "season": "All",
+    "description": "Duplicates any inserted gem or mineral indefinitely.",
+    "trivia": "Put Jade in Crystalariums to trade for Staircases at the Desert Trader on Sundays!",
+    "quick_facts": "Craft: 99 Stone, 5 Gold Bars, 2 Iridium Bars, 1 Battery Pack (Mining Lv 9)",
+    "aliases": [
+      "crystalariums"
+    ]
+  },
+  {
+    "item": "Dehydrator",
+    "category": "Equipment",
+    "season": "All",
+    "description": "Processes 5 fruits or mushrooms overnight into Dried Fruit/Mushrooms.",
+    "trivia": "Added in 1.6 — amazing for multi-harvest crops like Cranberries and Blueberries!",
+    "quick_facts": "Recipe sold at Pierre's for 10,000g (comes free with the Mushroom Cave)",
+    "aliases": [
+      "dehydrators"
+    ]
+  },
+  {
+    "item": "Iridium Sprinkler",
+    "category": "Equipment",
+    "season": "All",
+    "description": "A top-tier sprinkler that waters 24 adjacent tiles (5x5 area) every morning.",
+    "trivia": "Krobus sells 1 Iridium Sprinkler every Friday for 10,000g!",
+    "quick_facts": "Craft: 1 Gold Bar, 1 Iridium Bar, 1 Battery Pack (Farming Lv 9)",
+    "aliases": [
+      "iridium sprinklers"
+    ]
+  },
+  {
+    "item": "Keg",
+    "category": "Equipment",
+    "season": "All",
+    "description": "An artisan machine that turns fruit into Wine (3x base value) and hops into Pale Ale.",
+    "trivia": "Place Kegs inside Big Sheds, the Quarry, or the Bus Tunnel to save farm space!",
+    "quick_facts": "Craft: 30 Wood, 1 Copper Bar, 1 Iron Bar, 1 Oak Resin (Farming Lv 8)",
+    "aliases": [
+      "kegs"
+    ]
+  },
+  {
+    "item": "Preserves Jar",
+    "category": "Equipment",
+    "season": "All",
+    "description": "An artisan machine that turns fruit into Jelly and vegetables into Pickles (2x base + 50g).",
+    "trivia": "Faster than Kegs (2-3 days) and better profit on low-base-value crops!",
+    "quick_facts": "Craft: 50 Wood, 40 Stone, 8 Coal (Farming Lv 4)",
+    "aliases": [
+      "preserves jars"
+    ]
+  },
+  {
+    "item": "Quality Sprinkler",
+    "category": "Equipment",
+    "season": "All",
+    "description": "A mid-tier sprinkler that waters all 8 adjacent tiles (3x3 area) every morning.",
+    "trivia": "Huge quality-of-life upgrade once you hit Farming Level 6.",
+    "quick_facts": "Craft: 1 Iron Bar, 1 Gold Bar, 1 Refined Quartz (Farming Lv 6)",
+    "aliases": [
+      "quality sprinklers"
+    ]
+  },
+  {
+    "item": "Coconut",
+    "category": "Foraging",
+    "season": "All",
+    "description": "A forageable fruit found in the Calico Desert and Ginger Island.",
+    "trivia": "Loved by Haley and Linus; can also be shaken down from palm trees.",
+    "quick_facts": "Base sell: 100g",
+    "aliases": [
+      "coconuts"
+    ]
+  },
+  {
+    "item": "Truffle",
+    "category": "Foraging",
+    "season": "Spring, Summer, Fall",
+    "description": "A valuable mushroom dug up outdoors by Pigs on non-rainy days.",
+    "trivia": "With Botanist, every Truffle is Iridium (1,250g) — nearly as much as Truffle Oil without Artisan!",
+    "quick_facts": "Base sell: 625g (Iridium: 1,250g; Truffle Oil: 1,065g / 1,491g w/ Artisan)",
+    "aliases": [
+      "truffles"
+    ]
+  },
+  {
+    "item": "Apple",
+    "category": "Fruit",
+    "season": "Fall",
+    "description": "Fruit harvested daily from an Apple Tree during Fall (or year-round in the Greenhouse).",
+    "trivia": "You need 3 Apples for the Fodder Bundle in the Community Center!",
+    "quick_facts": "Base sell: 100g; Sapling costs 4,000g (28 days to mature)",
+    "aliases": [
+      "apples"
+    ]
+  },
+  {
+    "item": "Apricot",
+    "category": "Fruit",
+    "season": "Spring",
+    "description": "Fruit harvested daily from an Apricot Tree during Spring.",
+    "trivia": "Fruit trees increase in quality every year up to Iridium after 3 years.",
+    "quick_facts": "Base sell: 50g; Sapling costs 2,000g",
+    "aliases": [
+      "apricots"
+    ]
+  },
+  {
+    "item": "Banana",
+    "category": "Fruit",
+    "season": "Summer",
+    "description": "Tropical fruit harvested from a Banana Tree (Summer or year-round on Ginger Island).",
+    "trivia": "Needed to craft the Island Obelisk!",
+    "quick_facts": "Base sell: 150g; Sapling traded at Island Trader",
+    "aliases": [
+      "bananas"
+    ]
+  },
+  {
+    "item": "Cherry",
+    "category": "Fruit",
+    "season": "Spring",
+    "description": "Fruit harvested daily from a Cherry Tree during Spring.",
+    "trivia": "Keep the 8 surrounding tiles completely clear while the sapling grows.",
+    "quick_facts": "Base sell: 80g; Sapling costs 3,400g",
+    "aliases": [
+      "cherries"
+    ]
+  },
+  {
+    "item": "Mango",
+    "category": "Fruit",
+    "season": "Summer",
+    "description": "Tropical fruit harvested from a Mango Tree (Summer or year-round on Ginger Island).",
+    "trivia": "Loved by Leo and used in Mango Sticky Rice.",
+    "quick_facts": "Base sell: 130g; Sapling traded at Island Trader",
+    "aliases": [
+      "mangoes"
+    ]
+  },
+  {
+    "item": "Orange",
+    "category": "Fruit",
+    "season": "Summer",
+    "description": "Fruit harvested daily from an Orange Tree during Summer.",
+    "trivia": "Gus loves Oranges as a gift.",
+    "quick_facts": "Base sell: 100g; Sapling costs 4,000g",
+    "aliases": [
+      "oranges"
+    ]
+  },
+  {
+    "item": "Peach",
+    "category": "Fruit",
+    "season": "Summer",
+    "description": "Fruit harvested daily from a Peach Tree during Summer.",
+    "trivia": "Robin loves Peaches as a gift.",
+    "quick_facts": "Base sell: 140g; Sapling costs 6,000g",
+    "aliases": [
+      "peaches"
+    ]
+  },
+  {
+    "item": "Pomegranate",
+    "category": "Fruit",
+    "season": "Fall",
+    "description": "Fruit harvested daily from a Pomegranate Tree during Fall.",
+    "trivia": "Needed for the Enchanter's Bundle and loved by Elliott!",
+    "quick_facts": "Base sell: 140g; Sapling costs 6,000g",
+    "aliases": [
+      "pomegranates"
+    ]
+  },
+  {
+    "item": "Ancient Seed",
+    "category": "Items",
+    "season": "All",
+    "description": "A rare artifact that, once donated to the Museum, unlocks the craftable Ancient Seeds packet.",
+    "trivia": "Never sell your first Ancient Seed — donate it to Gunther to get both a plantable seed and the recipe!",
+    "quick_facts": "Found in Artifact Spots, Fishing Chests, and Mutant Bug Lair",
+    "aliases": [
+      "ancient seeds"
+    ]
+  },
+  {
+    "item": "Dinosaur Egg",
+    "category": "Items",
+    "season": "All",
+    "description": "A rare artifact that can be hatched in a Big/Deluxe Coop Incubator into a Dinosaur.",
+    "trivia": "Always incubate your first Dinosaur Egg so it lays more eggs before donating one to the Museum!",
+    "quick_facts": "Found in Skull Cavern Pepper Rex floors, Artifact Spots, and Fishing Chests",
+    "aliases": [
+      "dino egg"
+    ]
+  },
+  {
+    "item": "Rare Seed",
+    "category": "Items",
+    "season": "Fall",
+    "description": "A 1,000g seed bought from the Traveling Cart that grows into a Sweet Gem Berry in 24 days.",
+    "trivia": "Appears reliably at the Traveling Cart every Friday & Sunday during Spring and Summer.",
+    "quick_facts": "Grows into Sweet Gem Berry (base sell: 3,000g)",
+    "aliases": [
+      "rare seeds"
+    ]
+  },
+  {
     "item": "Stardrop",
     "category": "Items",
     "season": "All",
@@ -397,6 +792,15 @@
     ]
   },
   {
+    "item": "Skull Cavern",
+    "category": "Locations",
+    "season": "All",
+    "description": "An endless, dangerous desert dungeon rich in Iridium Ore, Prismatic Shards, and Treasure Rooms.",
+    "trivia": "Bring Spicy Eel, Triple Shot Espresso, Bombs, and Jade-traded Staircases for Floor 100!",
+    "quick_facts": "Unlocked with the Skull Key (Mine Floor 120) + repaired Bus",
+    "aliases": []
+  },
+  {
     "item": "Prismatic Shard",
     "category": "Minerals",
     "season": "All",
@@ -405,6 +809,24 @@
     "aliases": [
       "prismatic shards"
     ]
+  },
+  {
+    "item": "Hardwood",
+    "category": "Resources",
+    "season": "All",
+    "description": "Sturdy wood chopped from Large Stumps, Large Logs (Secret Woods), and Mahogany Trees.",
+    "trivia": "Plant Mahogany Seeds with Tree Fertilizer for a renewable Hardwood farm!",
+    "quick_facts": "Needed for Stable, House Upgrades, and Willy's Boat",
+    "aliases": []
+  },
+  {
+    "item": "Wood",
+    "category": "Resources",
+    "season": "All",
+    "description": "A core crafting and building resource chopped from trees and branches.",
+    "trivia": "Robin sells Wood for 10g in Year 1 and 50g in Year 2+.",
+    "quick_facts": "Used in almost every farm building and crafting recipe",
+    "aliases": []
   },
   {
     "item": "Abigail",
@@ -427,6 +849,24 @@
     "aliases": []
   },
   {
+    "item": "Caroline",
+    "category": "Villagers",
+    "season": "Winter 7",
+    "description": "Pierre's wife and Abigail's mother who tends a sunroom full of tea plants.",
+    "trivia": "Reach 2 hearts and enter her Sunroom for the Tea Sapling recipe — huge early-game money maker!",
+    "quick_facts": "Loved Gifts: Fish Taco, Green Tea, Summer Spangle, Tropical Curry",
+    "aliases": []
+  },
+  {
+    "item": "Clint",
+    "category": "Villagers",
+    "season": "Winter 26",
+    "description": "Pelican Town's blacksmith who upgrades tools, sells ore, and cracks open Geodes.",
+    "trivia": "Tool upgrades take 2 days — check the weather before upgrading your Watering Can!",
+    "quick_facts": "Loved Gifts: Amethyst, Aquamarine, Artichoke Dip, Emerald, Fiddlehead Risotto, Gold Bar, Iridium Bar, Jade, Omni Geode, Ruby, Topaz",
+    "aliases": []
+  },
+  {
     "item": "Elliott",
     "category": "Villagers",
     "season": "Fall 5",
@@ -444,6 +884,15 @@
     "description": "Works at the Stardrop Saloon and loves sewing, gemstones, and crystal energy.",
     "trivia": "At the Desert Festival, she may mention wishing she could visit her friend Sandy even while standing right near her.",
     "quick_facts": "Loved Gifts: Amethyst, Aquamarine, Cloth, Emerald, Jade, Ruby, Survival Burger, Topaz, Wool",
+    "aliases": []
+  },
+  {
+    "item": "Gus",
+    "category": "Villagers",
+    "season": "Summer 8",
+    "description": "Chef and owner of the Stardrop Saloon in the center of Pelican Town.",
+    "trivia": "Check his rotating daily dish for hard-to-get Community Center or gift foods.",
+    "quick_facts": "Loved Gifts: Diamond, Escargot, Fish Taco, Orange, Tropical Curry",
     "aliases": []
   },
   {
@@ -483,12 +932,50 @@
     "aliases": []
   },
   {
+    "item": "Lewis",
+    "category": "Villagers",
+    "season": "Spring 7",
+    "description": "The long-serving Mayor of Pelican Town who collects your shipping bin every night.",
+    "trivia": "You can find his Lucky Purple Shorts in Marnie's bedroom!",
+    "quick_facts": "Loved Gifts: Autumn's Bounty, Glazed Yams, Green Tea, Hot Pepper, Vegetable Medley",
+    "aliases": [
+      "mayor lewis"
+    ]
+  },
+  {
+    "item": "Linus",
+    "category": "Villagers",
+    "season": "Winter 3",
+    "description": "A gentle wild man living in a tent in the mountains north of Robin's shop.",
+    "trivia": "Befriending Linus to 3 hearts unlocks the Sashimi recipe — one of the best early-game foods!",
+    "quick_facts": "Loved Gifts: Blueberry Tart, Cactus Fruit, Coconut, Dish O' The Sea, Yam",
+    "aliases": []
+  },
+  {
+    "item": "Marnie",
+    "category": "Villagers",
+    "season": "Fall 18",
+    "description": "Owner of Marnie's Ranch south of the farm, selling livestock, hay, and the Auto-Grabber.",
+    "trivia": "Closed on Mondays and Tuesdays — buy the Animal Catalogue in 1.6 to shop even when she's away!",
+    "quick_facts": "Loved Gifts: Diamond, Farmer's Lunch, Pink Cake, Pumpkin Pie",
+    "aliases": []
+  },
+  {
     "item": "Maru",
     "category": "Villagers",
     "season": "Summer 10",
     "description": "A bright inventor and nurse who lives in the mountains with Demetrius and Robin and works at Harvey's Clinic.",
     "trivia": "In her 10-heart event, Maru reveals her sentient robot creation named MarILDA.",
     "quick_facts": "Loved Gifts: Battery Pack, Cauliflower, Cheese Cauliflower, Diamond, Gold Bar, Iridium Bar, Pepper Poppers, Rhubarb Pie, Strawberry",
+    "aliases": []
+  },
+  {
+    "item": "Pam",
+    "category": "Villagers",
+    "season": "Spring 18",
+    "description": "Penny's mother and Pelican Town's bus driver to the Calico Desert.",
+    "trivia": "Gift her a Parsnip or Beer right by the bus stop on your way to Skull Cavern!",
+    "quick_facts": "Loved Gifts: Beer, Cactus Fruit, Glazed Yams, Mead, Pale Ale, Parsnip, Parsnip Soup, Piña Colada",
     "aliases": []
   },
   {
@@ -501,6 +988,24 @@
     "aliases": []
   },
   {
+    "item": "Pierre",
+    "category": "Villagers",
+    "season": "Spring 26",
+    "description": "Owner of Pierre's General Store in Pelican Town, selling seasonal seeds and backpacks.",
+    "trivia": "Closed on Wednesdays until the Community Center is completed.",
+    "quick_facts": "Loved Gifts: Fried Calamari",
+    "aliases": []
+  },
+  {
+    "item": "Robin",
+    "category": "Villagers",
+    "season": "Fall 21",
+    "description": "Pelican Town's carpenter who builds farm buildings and house upgrades from her mountain shop.",
+    "trivia": "Her shop is closed on Tuesdays (she's at aerobics class at Pierre's).",
+    "quick_facts": "Loved Gifts: Goat Cheese, Peach, Spaghetti",
+    "aliases": []
+  },
+  {
     "item": "Sam",
     "category": "Villagers",
     "season": "Summer 17",
@@ -510,6 +1015,15 @@
     "aliases": [
       "samson"
     ]
+  },
+  {
+    "item": "Sandy",
+    "category": "Villagers",
+    "season": "Fall 15",
+    "description": "Runs the Oasis shop in the Calico Desert, selling Starfruit, Rhubarb, and Beet seeds.",
+    "trivia": "She loves Sweet Peas, Crocuses, and Daffodils — easy forageable loved gifts!",
+    "quick_facts": "Loved Gifts: Crocus, Daffodil, Mango Sticky Rice, Sweet Pea",
+    "aliases": []
   },
   {
     "item": "Sebastian",
@@ -530,6 +1044,26 @@
     "trivia": "Reaching 8 hearts with Shane unlocks the ability to raise Blue Chickens from Marnie!",
     "quick_facts": "Loved Gifts: Beer, Hot Pepper, Pepper Poppers, Pizza",
     "aliases": []
+  },
+  {
+    "item": "Willy",
+    "category": "Villagers",
+    "season": "Summer 24",
+    "description": "The fisherman running the Fish Shop on the beach pier who gifts you your first Bamboo Pole.",
+    "trivia": "After completing the Community Center, help repair his boat to reach Ginger Island!",
+    "quick_facts": "Loved Gifts: Catfish, Diamond, Iridium Bar, Mead, Octopus, Pumpkin, Sea Cucumber, Sturgeon",
+    "aliases": []
+  },
+  {
+    "item": "Wizard",
+    "category": "Villagers",
+    "season": "Winter 17",
+    "description": "M. Rasmodius, the arcane resident of the Wizard's Tower who unlocks the Community Center and endgame Obelisks.",
+    "trivia": "At 4 hearts, you can access the Shrine of Illusions in his basement to change your appearance.",
+    "quick_facts": "Loved Gifts: Purple Mushroom, Solar Essence, Super Cucumber, Void Essence",
+    "aliases": [
+      "rasmodius"
+    ]
   },
   {
     "item": "Galaxy Sword",
