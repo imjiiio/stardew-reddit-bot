@@ -94,7 +94,7 @@ def build_item_reply(
     if truncated_count > 0:
         body += f"\n\n*(+{truncated_count} more item(s) omitted to keep replies concise.)*"
 
-    feedback_url = "https://github.com/imjiiio/stardewvalley-devvit-bot/issues/new/choose"
+    feedback_url = "https://stardew-bot-portal.web.app"
     footer = (
         "\n\n---\n"
         f"^(Stardew Bot · Summon me in any comment with [[Item Name]], e.g. [[Starfruit]] · [GitHub]({repo_url}) · [Suggest / Feedback]({feedback_url}))"
