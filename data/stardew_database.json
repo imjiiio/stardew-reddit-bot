@@ -30,8 +30,7 @@
     "trivia": "Always place your first Dinosaur Egg in the Incubator instead of donating it to the Museum!",
     "aliases": [
       "dinosaurs",
-      "dino",
-      "dinosaur egg"
+      "dino"
     ]
   },
   {
@@ -84,9 +83,7 @@
     "description": "A Deluxe Barn animal that digs up Truffles when let outside on non-rainy days.",
     "trivia": "With the Botanist profession, every Truffle a Pig finds is guaranteed Iridium quality!",
     "aliases": [
-      "pigs",
-      "truffle",
-      "truffles"
+      "pigs"
     ]
   },
   {
@@ -115,8 +112,6 @@
     "trivia": "Planting it in the Greenhouse or Ginger Island creates an infinite weekly wine empire.",
     "quick_facts": "Base sell: 550g (Wine: 1,650g / 2,310g w/ Artisan); regrows every 7 days",
     "aliases": [
-      "ancient seed",
-      "ancient seeds",
       "ancient fruits"
     ]
   },
@@ -168,8 +163,7 @@
     "description": "Spring and Summer crop that regrows every 2 days and yields 4 beans per harvest.",
     "trivia": "A must-have crop in the Greenhouse — y'know, for Coffee and Triple Shot Espresso.",
     "aliases": [
-      "coffee beans",
-      "coffee"
+      "coffee beans"
     ]
   },
   {
@@ -350,8 +344,6 @@
     "description": "A 24-day fall crop grown from Rare Seeds bought at the Traveling Cart.",
     "trivia": "Give one to Old Master Cannoli in the Secret Woods for a Stardrop!",
     "aliases": [
-      "rare seed",
-      "rare seeds",
       "sweet gem berries"
     ]
   },
