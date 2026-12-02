@@ -39,6 +39,8 @@ def strip_ignored_markdown(text: str) -> str:
     cleaned = FENCED_CODE_RE.sub(" ", text)
     cleaned = INLINE_CODE_RE.sub(" ", cleaned)
     cleaned = BLOCKQUOTE_LINE_RE.sub(" ", cleaned)
+    # Reddit's Rich Text Editor escapes literal brackets as \[ and \]
+    cleaned = cleaned.replace(r"\[", "[").replace(r"\]", "]")
     return cleaned
 
 
