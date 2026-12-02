@@ -15,7 +15,7 @@ def test_extract_item_queries_ignores_quotes_and_code_blocks():
         "> Mention items with [[Item Name]]\n"
         "Here is inline code `[[Melon]]` and a fenced block:\n"
         "```\n[[Parsnip]]\n```\n"
-        "Actually tell me about [[Starfruit]]!"
+        r"Actually tell me about \[\[Starfruit\]\]!"
     )
     assert extract_item_queries(text) == ("Starfruit",)
 
