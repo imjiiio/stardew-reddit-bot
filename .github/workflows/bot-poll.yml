@@ -1,0 +1,62 @@
+name: Scheduled Bot Poll
+
+on:
+  schedule:
+    # Runs every 10 minutes (100% free on public GitHub repositories)
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Run in dry-run mode (no replies posted)"
+        required: false
+        default: "true"
+      subreddit:
+        description: "Target subreddit override"
+        required: false
+        default: "testingground4bots"
+
+jobs:
+  poll:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Restore SQLite state cache
+        uses: actions/cache@v4
+        with:
+          path: data/bot_state.db
+          key: stardew-bot-sqlite-${{ github.run_id }}
+          restore-keys: |
+            stardew-bot-sqlite-
+
+      - name: Install bot
+        run: pip install .
+
+      - name: Run single poll cycle
+        env:
+          REDDIT_CLIENT_ID: ${{ secrets.REDDIT_CLIENT_ID }}
+          REDDIT_CLIENT_SECRET: ${{ secrets.REDDIT_CLIENT_SECRET }}
+          REDDIT_USERNAME: ${{ secrets.REDDIT_USERNAME }}
+          REDDIT_PASSWORD: ${{ secrets.REDDIT_PASSWORD }}
+          REDDIT_USER_AGENT: ${{ secrets.REDDIT_USER_AGENT }}
+          TARGET_SUBREDDIT: ${{ inputs.subreddit || vars.TARGET_SUBREDDIT || 'testingground4bots' }}
+          DRY_RUN: ${{ inputs.dry_run || vars.DRY_RUN || 'true' }}
+          STREAM_MODE: comments
+          DATABASE_PATH: data/bot_state.db
+        run: |
+          if [ -z "$REDDIT_CLIENT_ID" ] || [ -z "$REDDIT_CLIENT_SECRET" ]; then
+            echo "Reddit secrets not configured yet — skipping poll." >> "$GITHUB_STEP_SUMMARY"
+            echo "Reddit secrets not configured yet — skipping poll."
+            exit 0
+          fi
+          python -m stardew_bot --once --limit 100
+          {
+            echo "## Stardew Valley Reddit Bot — Poll Summary"
+            echo '```text'
+            python -m stardew_bot --metrics --days 30
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
