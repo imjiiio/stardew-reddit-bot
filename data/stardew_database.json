@@ -1,0 +1,550 @@
+[
+  {
+    "item": "Chicken",
+    "category": "Animals",
+    "season": "All",
+    "description": "A farm animal that lives in a Coop and lays Eggs daily.",
+    "trivia": "A Blue Chicken egg was added to Terraria with ConcernedApe's permission in October 2022.",
+    "aliases": [
+      "chickens",
+      "blue chicken",
+      "void chicken",
+      "golden chicken"
+    ]
+  },
+  {
+    "item": "Cow",
+    "category": "Animals",
+    "season": "All",
+    "description": "A farm animal that lives in a Barn and produces Milk daily.",
+    "trivia": "Leaving pregnancy enabled gives Cows a small overnight chance to give birth to a calf.",
+    "aliases": [
+      "cows"
+    ]
+  },
+  {
+    "item": "Dinosaur",
+    "category": "Animals",
+    "season": "All",
+    "description": "A Coop animal hatched by placing a Dinosaur Egg into an Incubator.",
+    "trivia": "Always place your first Dinosaur Egg in the Incubator instead of donating it to the Museum!",
+    "aliases": [
+      "dinosaurs",
+      "dino",
+      "dinosaur egg"
+    ]
+  },
+  {
+    "item": "Duck",
+    "category": "Animals",
+    "season": "All",
+    "description": "An animal that lives in a Big Coop and produces Duck Eggs and Duck Feathers.",
+    "trivia": "Ducks can actually hop into and swim in your farm pond!",
+    "aliases": [
+      "ducks"
+    ]
+  },
+  {
+    "item": "Goat",
+    "category": "Animals",
+    "season": "All",
+    "description": "A Big Barn animal that produces Goat Milk every other day.",
+    "trivia": "Goat Cheese sells for more per unit, though Cows often edge out Goats on daily gold without Artisan.",
+    "aliases": [
+      "goats"
+    ]
+  },
+  {
+    "item": "Horse",
+    "category": "Animals",
+    "season": "All",
+    "description": "A mount unlocked with the Stable that boosts movement speed by 30%.",
+    "trivia": "You can place hats on your Horse!",
+    "aliases": [
+      "horses"
+    ]
+  },
+  {
+    "item": "Pets",
+    "category": "Animals",
+    "season": "All",
+    "description": "The player can adopt a cat or dog early in the game, and later adopt additional pets including turtles.",
+    "trivia": "Hats can be placed on Cats and Dogs, but not on Turtles.",
+    "aliases": [
+      "pet",
+      "cat",
+      "dog",
+      "turtle"
+    ]
+  },
+  {
+    "item": "Pig",
+    "category": "Animals",
+    "season": "Spring, Summer, Fall",
+    "description": "A Deluxe Barn animal that digs up Truffles when let outside on non-rainy days.",
+    "trivia": "With the Botanist profession, every Truffle a Pig finds is guaranteed Iridium quality!",
+    "aliases": [
+      "pigs",
+      "truffle",
+      "truffles"
+    ]
+  },
+  {
+    "item": "Rabbit",
+    "category": "Animals",
+    "season": "All",
+    "description": "A farm animal that lives in a Deluxe Coop and drops Wool and Rabbit's Feet.",
+    "trivia": "Rabbits are the only livestock animals that cannot reproduce in-game.",
+    "aliases": [
+      "rabbits"
+    ]
+  },
+  {
+    "item": "Sheep",
+    "category": "Animals",
+    "season": "All",
+    "description": "A Deluxe Barn animal that produces Wool when sheared.",
+    "trivia": "With the Shepherd profession and max friendship/happiness, Sheep can produce Wool every single day.",
+    "aliases": []
+  },
+  {
+    "item": "Ancient Fruit",
+    "category": "Crops",
+    "season": "Spring, Summer, Fall",
+    "description": "A rare multi-season crop that takes 28 days to mature and regrows every 7 days.",
+    "trivia": "Planting it in the Greenhouse or Ginger Island creates an infinite weekly wine empire.",
+    "quick_facts": "Base sell: 550g (Wine: 1,650g / 2,310g w/ Artisan); regrows every 7 days",
+    "aliases": [
+      "ancient seed",
+      "ancient seeds",
+      "ancient fruits"
+    ]
+  },
+  {
+    "item": "Blue Jazz",
+    "category": "Crops",
+    "season": "Spring",
+    "description": "A spring flower crop that grows in 7 days.",
+    "trivia": "It has 6 different colors!",
+    "aliases": [
+      "blue jazz flower"
+    ]
+  },
+  {
+    "item": "Blueberry",
+    "category": "Crops",
+    "season": "Summer",
+    "description": "A summer crop that grows in 13 days and regrows 3 berries every 4 days.",
+    "trivia": "Great for Dehydrators because each harvest yields multiple berries!",
+    "quick_facts": "Base sell: 50g x 3 berries per harvest; regrows every 4 days",
+    "aliases": [
+      "blueberries"
+    ]
+  },
+  {
+    "item": "Carrot",
+    "category": "Crops",
+    "season": "Spring",
+    "description": "Spring root vegetable with a fast 3-day growth time.",
+    "trivia": "You can feed a carrot to your horse to slightly increase its speed for the day!",
+    "aliases": [
+      "carrots"
+    ]
+  },
+  {
+    "item": "Cauliflower",
+    "category": "Crops",
+    "season": "Spring",
+    "description": "Spring crop that takes 12 days and can form giant crops in a 3x3 grid.",
+    "trivia": "It is one of Maru's loved gifts.",
+    "aliases": [
+      "cauliflowers"
+    ]
+  },
+  {
+    "item": "Coffee Bean",
+    "category": "Crops",
+    "season": "Spring, Summer",
+    "description": "Spring and Summer crop that regrows every 2 days and yields 4 beans per harvest.",
+    "trivia": "A must-have crop in the Greenhouse — y'know, for Coffee and Triple Shot Espresso.",
+    "aliases": [
+      "coffee beans",
+      "coffee"
+    ]
+  },
+  {
+    "item": "Corn",
+    "category": "Crops",
+    "season": "Summer, Fall",
+    "description": "A summer and fall crop that grows in 14 days and regrows every 4 days.",
+    "trivia": "Put it in the Oil Maker to produce Oil.",
+    "aliases": []
+  },
+  {
+    "item": "Garlic",
+    "category": "Crops",
+    "season": "Spring",
+    "description": "A Year 2+ spring crop that grows in 4 days with a moderate sell price.",
+    "trivia": "You can craft Oil of Garlic after reaching Combat Level 6!",
+    "aliases": []
+  },
+  {
+    "item": "Green Bean",
+    "category": "Crops",
+    "season": "Spring",
+    "description": "A trellis spring crop that grows in 10 days and regrows every 3 days.",
+    "trivia": "Trellis crops cannot be walked through until they wilt.",
+    "aliases": [
+      "green beans"
+    ]
+  },
+  {
+    "item": "Hops",
+    "category": "Crops",
+    "season": "Summer",
+    "description": "A trellis summer crop that grows in 11 days and regrows daily.",
+    "trivia": "Turn it into Pale Ale using a Keg for one of the highest gold-per-day returns.",
+    "quick_facts": "Pale Ale in Keg sells for 300g (420g w/ Artisan) every ~1.5 days",
+    "aliases": [
+      "hop",
+      "hops starter"
+    ]
+  },
+  {
+    "item": "Hot Pepper",
+    "category": "Crops",
+    "season": "Summer",
+    "description": "A summer crop that grows in 5 days and regrows every 3 days.",
+    "trivia": "Both Mayor Lewis and Shane love Hot Peppers as gifts.",
+    "aliases": [
+      "hot peppers",
+      "pepper",
+      "peppers"
+    ]
+  },
+  {
+    "item": "Kale",
+    "category": "Crops",
+    "season": "Spring",
+    "description": "A fast-growing 6-day spring vegetable harvested with a scythe.",
+    "trivia": "It provides a high amount of Farming XP in the early game.",
+    "aliases": []
+  },
+  {
+    "item": "Melon",
+    "category": "Crops",
+    "season": "Summer",
+    "description": "A summer crop that grows in 12 days.",
+    "trivia": "Can grow into a giant crop when planted in a 3x3 grid.",
+    "aliases": [
+      "melons"
+    ]
+  },
+  {
+    "item": "Parsnip",
+    "category": "Crops",
+    "season": "Spring",
+    "description": "Fast-growing 4-day spring crop with no regrowth.",
+    "trivia": "Starter seeds given by Mayor Lewis on Day 1.",
+    "aliases": [
+      "parsnips"
+    ]
+  },
+  {
+    "item": "Poppy",
+    "category": "Crops",
+    "season": "Summer",
+    "description": "A summer flower that grows in 7 days.",
+    "trivia": "Loved by Penny, but hated by almost every other villager.",
+    "aliases": [
+      "poppies"
+    ]
+  },
+  {
+    "item": "Potato",
+    "category": "Crops",
+    "season": "Spring",
+    "description": "6-day spring crop with a chance to yield extra potatoes on harvest.",
+    "trivia": "Higher daily luck increases the chance of producing bonus potatoes.",
+    "aliases": [
+      "potatoes"
+    ]
+  },
+  {
+    "item": "Radish",
+    "category": "Crops",
+    "season": "Summer",
+    "description": "A summer root crop that grows in 6 days.",
+    "trivia": "Not the highest profit crop, but essential for cooking recipes like Radish Salad.",
+    "aliases": [
+      "radishes"
+    ]
+  },
+  {
+    "item": "Red Cabbage",
+    "category": "Crops",
+    "season": "Summer",
+    "description": "A summer crop that grows in 9 days.",
+    "trivia": "Normally unlocked in Year 2, though you can sometimes find seeds at the Traveling Cart in Year 1.",
+    "aliases": [
+      "red cabbages"
+    ]
+  },
+  {
+    "item": "Rhubarb",
+    "category": "Crops",
+    "season": "Spring",
+    "description": "13-day spring crop whose seeds are sold at the Oasis in the Calico Desert.",
+    "trivia": "Sold by Sandy at the Oasis rather than Pierre.",
+    "aliases": [
+      "rhubarbs"
+    ]
+  },
+  {
+    "item": "Starfruit",
+    "category": "Crops",
+    "season": "Summer",
+    "description": "A high-value summer crop that grows in 13 days from Oasis seeds.",
+    "trivia": "One of the most valuable crops in the game. Kegs! Kegs! Kegs!",
+    "quick_facts": "Base sell: 750g (Wine: 2,250g / 3,150g w/ Artisan); 13 days growth",
+    "aliases": [
+      "starfruits",
+      "star fruit"
+    ]
+  },
+  {
+    "item": "Strawberry",
+    "category": "Crops",
+    "season": "Spring",
+    "description": "Spring crop that regrows every 4 days; seeds are sold at the Egg Festival.",
+    "trivia": "Highly profitable due to multiple harvests — many players save seeds for Year 2 Day 1.",
+    "quick_facts": "Base sell: 120g; regrows every 4 days (Egg Festival seeds: 100g)",
+    "aliases": [
+      "strawberries"
+    ]
+  },
+  {
+    "item": "Summer Spangle",
+    "category": "Crops",
+    "season": "Summer",
+    "description": "A colorful summer flower that grows in 8 days.",
+    "trivia": "Loved by Caroline and popular for dyeing because of its variety of colors!",
+    "aliases": [
+      "summer spangles"
+    ]
+  },
+  {
+    "item": "Sunflower",
+    "category": "Crops",
+    "season": "Summer, Fall",
+    "description": "A summer and fall flower crop that grows in 8 days.",
+    "trivia": "Drops 0-2 Sunflower Seeds upon harvest which can be replanted.",
+    "aliases": [
+      "sunflowers"
+    ]
+  },
+  {
+    "item": "Sweet Gem Berry",
+    "category": "Crops",
+    "season": "Fall",
+    "description": "A 24-day fall crop grown from Rare Seeds bought at the Traveling Cart.",
+    "trivia": "Give one to Old Master Cannoli in the Secret Woods for a Stardrop!",
+    "aliases": [
+      "rare seed",
+      "rare seeds",
+      "sweet gem berries"
+    ]
+  },
+  {
+    "item": "Tomato",
+    "category": "Crops",
+    "season": "Summer",
+    "description": "A summer crop that grows in 11 days and regrows every 4 days.",
+    "trivia": "Demetrius insists a Tomato is a fruit (even during Robin's cutscene).",
+    "aliases": [
+      "tomatoes"
+    ]
+  },
+  {
+    "item": "Tulip",
+    "category": "Crops",
+    "season": "Spring",
+    "description": "A 6-day spring flower crop.",
+    "trivia": "Loved by Evelyn and comes in 5 different colors.",
+    "aliases": [
+      "tulips"
+    ]
+  },
+  {
+    "item": "Unmilled Rice",
+    "category": "Crops",
+    "season": "Spring",
+    "description": "Spring crop that grows faster when planted near water; mills into Rice.",
+    "trivia": "You can put it in a Preserves Jar to pickle it or in a Keg to make Vinegar.",
+    "aliases": [
+      "rice",
+      "rice shoot"
+    ]
+  },
+  {
+    "item": "Wheat",
+    "category": "Crops",
+    "season": "Summer, Fall",
+    "description": "A summer and fall crop that grows in 4 days.",
+    "trivia": "Wheat has a chance to drop Hay when harvested with a scythe.",
+    "aliases": []
+  },
+  {
+    "item": "Stardrop",
+    "category": "Items",
+    "season": "All",
+    "description": "A mysterious fruit that permanently increases your maximum energy by 34 points.",
+    "trivia": "There are 7 Stardrops total in the game, and eating one references your chosen \"Favorite Thing\" from character creation.",
+    "aliases": [
+      "stardrops"
+    ]
+  },
+  {
+    "item": "Prismatic Shard",
+    "category": "Minerals",
+    "season": "All",
+    "description": "One of the rarest items in Stardew Valley, found in Mystic Stones, Omni Geodes, and Skull Cavern.",
+    "trivia": "Hold your first Prismatic Shard in the center of the Three Pillars in the Calico Desert instead of donating it to Gunther!",
+    "aliases": [
+      "prismatic shards"
+    ]
+  },
+  {
+    "item": "Abigail",
+    "category": "Villagers",
+    "season": "Fall 13",
+    "description": "An adventurous villager who lives above Pierre's General Store — loves gaming, exploring, and the occult.",
+    "trivia": "She has a famous habit of reacting to liked mineral gifts (like Quartz and Amethyst) as if she's going to eat them.",
+    "quick_facts": "Loved Gifts: Amethyst, Blackberry Cobbler, Chocolate Cake, Pufferfish, Pumpkin, Spicy Eel",
+    "aliases": [
+      "abby"
+    ]
+  },
+  {
+    "item": "Alex",
+    "category": "Villagers",
+    "season": "Summer 13",
+    "description": "A sporty young villager living with George and Evelyn who dreams of becoming a pro gridball athlete.",
+    "trivia": "During early development before release, Alex was originally named \"Josh\".",
+    "quick_facts": "Loved Gifts: Complete Breakfast, Jack Be Nimble Jack Be Thick, Salmon Dinner",
+    "aliases": []
+  },
+  {
+    "item": "Elliott",
+    "category": "Villagers",
+    "season": "Fall 5",
+    "description": "A romantic writer living alone in a cabin on the beach.",
+    "trivia": "He is one of the three \"older bachelors\" in Pelican Town.",
+    "quick_facts": "Loved Gifts: Crab Cakes, Duck Feather, Lobster, Pomegranate, Squid Ink, Tom Kha Soup",
+    "aliases": [
+      "elliot"
+    ]
+  },
+  {
+    "item": "Emily",
+    "category": "Villagers",
+    "season": "Spring 27",
+    "description": "Works at the Stardrop Saloon and loves sewing, gemstones, and crystal energy.",
+    "trivia": "At the Desert Festival, she may mention wishing she could visit her friend Sandy even while standing right near her.",
+    "quick_facts": "Loved Gifts: Amethyst, Aquamarine, Cloth, Emerald, Jade, Ruby, Survival Burger, Topaz, Wool",
+    "aliases": []
+  },
+  {
+    "item": "Haley",
+    "category": "Villagers",
+    "season": "Spring 14",
+    "description": "Initially comes across as superficial, but goes through one of the biggest character arcs as you befriend her.",
+    "trivia": "Speedrunners (like BlaDe) have routes specifically designed to marry Haley before the Year 1 Flower Dance.",
+    "quick_facts": "Loved Gifts: Coconut, Fruit Salad, Pink Cake, Sunflower",
+    "aliases": []
+  },
+  {
+    "item": "Harvey",
+    "category": "Villagers",
+    "season": "Winter 14",
+    "description": "Pelican Town's doctor who runs the medical clinic and loves aviation and jazz.",
+    "trivia": "Even if you marry Harvey, he still charges you the clinic fee if you pass out in the mines.",
+    "quick_facts": "Loved Gifts: Coffee, Pickles, Super Meal, Truffle Oil, Wine",
+    "aliases": []
+  },
+  {
+    "item": "Krobus",
+    "category": "Villagers",
+    "season": "Winter 1",
+    "description": "A friendly shadow person who runs a shop in the Sewers and can become your roommate.",
+    "trivia": "Instead of marriage, you can invite Krobus to live at your farmhouse with a Void Ghost Pendant!",
+    "quick_facts": "Loved Gifts: Diamond, Iridium Bar, Monster Compendium, Pumpkin, Void Egg, Void Mayonnaise, Wild Horseradish",
+    "aliases": []
+  },
+  {
+    "item": "Leah",
+    "category": "Villagers",
+    "season": "Winter 23",
+    "description": "A nature-loving sculptor living in a cottage south of Marnie's Ranch.",
+    "trivia": "Leah is left-handed, which you can spot in her sculpting and drawing animations.",
+    "quick_facts": "Loved Gifts: Goat Cheese, Poppyseed Muffin, Salad, Stir Fry, Truffle, Vegetable Medley, Wine",
+    "aliases": []
+  },
+  {
+    "item": "Maru",
+    "category": "Villagers",
+    "season": "Summer 10",
+    "description": "A bright inventor and nurse who lives in the mountains with Demetrius and Robin and works at Harvey's Clinic.",
+    "trivia": "In her 10-heart event, Maru reveals her sentient robot creation named MarILDA.",
+    "quick_facts": "Loved Gifts: Battery Pack, Cauliflower, Cheese Cauliflower, Diamond, Gold Bar, Iridium Bar, Pepper Poppers, Rhubarb Pie, Strawberry",
+    "aliases": []
+  },
+  {
+    "item": "Penny",
+    "category": "Villagers",
+    "season": "Fall 2",
+    "description": "Lives with her mom Pam in the trailer by the river and tutors Vincent and Jas at the Museum.",
+    "trivia": "Her name is a pun on the copper coin — and she frequently mentions the smell of copper in dialogue.",
+    "quick_facts": "Loved Gifts: Diamond, Emerald, Melon, Poppy, Poppyseed Muffin, Red Plate, Roots Platter, Sandfish, Tom Kha Soup",
+    "aliases": []
+  },
+  {
+    "item": "Sam",
+    "category": "Villagers",
+    "season": "Summer 17",
+    "description": "An outgoing, energetic musician who plays guitar in a band with Sebastian and Abigail.",
+    "trivia": "\"Sam\" is short for \"Samson\", which he reveals once you build a close friendship.",
+    "quick_facts": "Loved Gifts: Cactus Fruit, Maple Bar, Pizza, Tigerseye",
+    "aliases": [
+      "samson"
+    ]
+  },
+  {
+    "item": "Sebastian",
+    "category": "Villagers",
+    "season": "Winter 10",
+    "description": "A freelance programmer who lives in the basement of his mother Robin's carpenter shop.",
+    "trivia": "He repairs a motorcycle and takes you on a ride during his 10-heart event.",
+    "quick_facts": "Loved Gifts: Frozen Tear, Frog Egg, Obsidian, Pumpkin Soup, Sashimi, Void Egg",
+    "aliases": [
+      "seb"
+    ]
+  },
+  {
+    "item": "Shane",
+    "category": "Villagers",
+    "season": "Spring 20",
+    "description": "Starts out gruff and struggling while working at JojaMart, but opens up deeply as you befriend him.",
+    "trivia": "Reaching 8 hearts with Shane unlocks the ability to raise Blue Chickens from Marnie!",
+    "quick_facts": "Loved Gifts: Beer, Hot Pepper, Pepper Poppers, Pizza",
+    "aliases": []
+  },
+  {
+    "item": "Galaxy Sword",
+    "category": "Weapons",
+    "season": "All",
+    "description": "A powerful Level 13 sword obtained by bringing a Prismatic Shard to the Three Pillars in the Calico Desert.",
+    "trivia": "Once unlocked, you can buy the Galaxy Hammer and Galaxy Dagger from the Adventurer's Guild.",
+    "aliases": []
+  }
+]
