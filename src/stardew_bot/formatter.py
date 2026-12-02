@@ -7,6 +7,8 @@ from typing import Callable
 
 from stardew_bot.database import KnowledgeBase, StardewItem
 
+MAX_ITEMS_FOR_TRIVIA = 2
+
 
 @dataclass(frozen=True)
 class FormattedReply:
@@ -17,6 +19,14 @@ class FormattedReply:
     wiki_fallback_items: tuple[StardewItem, ...]
     unknown_items: tuple[str, ...]
     truncated_count: int = 0
+
+
+def _format_quick_facts_line(raw: str) -> str:
+    if ":" in raw:
+        label, rest = raw.split(":", 1)
+        if 0 < len(label.strip()) <= 24:
+            return f"• **{label.strip()}:** {rest.strip()}"
+    return f"• **Quick Facts:** {raw}"
 
 
 def build_item_reply(
@@ -53,17 +63,16 @@ def build_item_reply(
         truncated_count = len(resolved) - max_items
         resolved = resolved[:max_items]
 
+    include_trivia = len(resolved) <= MAX_ITEMS_FOR_TRIVIA
     sections: list[str] = []
     for item in resolved:
         meta = f"{item.category} · {item.season}" if item.season else item.category
-        header = f"**{item.name}** *({meta})*"
-        lines = [f"{header}: {item.description}"]
+        lines = [f"**[{item.name}]({item.wiki_url})** *({meta})* — {item.description}"]
         if item.quick_facts:
-            lines.append(f"**Quick Facts:** {item.quick_facts}")
-        if item.trivia:
-            lines.append(f"**DYK?:** >!{item.trivia}!<")
-        lines.append(f"Wiki: [{item.name}]({item.wiki_url})")
-        sections.append("\n\n".join(lines))
+            lines.append(_format_quick_facts_line(item.quick_facts))
+        if include_trivia and item.trivia:
+            lines.append(f"• **DYK?** >!{item.trivia}!<")
+        sections.append("  \n".join(lines))
 
     if reply_on_unknown and unknown:
         remaining_slots = max(0, max_items - len(resolved))
@@ -87,8 +96,7 @@ def build_item_reply(
 
     footer = (
         "\n\n---\n"
-        f"^(I'm a Stardew Valley lookup bot! Mention items with `[[Item Name]]` · "
-        f"[GitHub]({repo_url}) · reply `!optout` to opt out.)"
+        f"^(Stardew Bot · Use [[Item]] · [GitHub]({repo_url}) · Reply !optout to opt out)"
     )
     return FormattedReply(
         markdown=body + footer,
