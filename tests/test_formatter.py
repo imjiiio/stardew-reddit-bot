@@ -15,7 +15,7 @@ def test_format_known_item_with_spoiler_and_wiki_link():
     assert result.matched_items == ("Starfruit",)
     assert "**[Starfruit](https://stardewvalleywiki.com/Starfruit)**" in result.markdown
     assert ">!" in result.markdown and "!<" in result.markdown
-    assert "!optout" in result.markdown
+    assert "Summon me in any comment" in result.markdown
 
 
 def test_dedupes_aliases_to_single_canonical_item():
