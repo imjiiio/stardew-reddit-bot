@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stardew-reddit-bot"
+version = "2.0.0"
+description = "Resilient Python + PRAW Reddit automation bot for r/StardewValley with structured stream parsing, SQLite deduplication, cooldowns, and observability."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "praw>=7.7.1,<8.0.0",
+    "python-dotenv>=1.0.1,<2.0.0",
+    "requests>=2.31.0,<3.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-cov>=5.0.0",
+]
+
+[project.scripts]
+stardew-bot = "stardew_bot.main:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-v"
