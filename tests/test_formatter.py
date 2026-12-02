@@ -13,9 +13,8 @@ def test_format_known_item_with_spoiler_and_wiki_link():
     result = build_item_reply(("Starfruit",), kb)
     assert result.markdown is not None
     assert result.matched_items == ("Starfruit",)
-    assert "**Starfruit**" in result.markdown
+    assert "**[Starfruit](https://stardewvalleywiki.com/Starfruit)**" in result.markdown
     assert ">!" in result.markdown and "!<" in result.markdown
-    assert "https://stardewvalleywiki.com/Starfruit" in result.markdown
     assert "!optout" in result.markdown
 
 
