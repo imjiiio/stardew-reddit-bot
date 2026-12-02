@@ -1,0 +1,26 @@
+# Render Blueprint (https://render.com/docs/blueprint-spec)
+services:
+  - type: web
+    name: stardew-valley-reddit-bot
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: TARGET_SUBREDDIT
+        value: testingground4bots
+      - key: DRY_RUN
+        value: "true"
+      - key: STREAM_MODE
+        value: comments
+      - key: HEALTH_PORT
+        value: "8080"
+      - key: REDDIT_CLIENT_ID
+        sync: false
+      - key: REDDIT_CLIENT_SECRET
+        sync: false
+      - key: REDDIT_USERNAME
+        sync: false
+      - key: REDDIT_PASSWORD
+        sync: false
+      - key: REDDIT_USER_AGENT
+        value: "StardewValleyBot/2.0 (by u/Stardew-Valley-Bot)"
