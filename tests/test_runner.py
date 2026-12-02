@@ -220,15 +220,15 @@ def test_wiki_fallback_replies_and_flags_missing_item_while_tier3_is_silent(tmp_
     wiki_client = MagicMock()
     wiki_client.fetch_item.side_effect = lambda q: (
         StardewItem(
-            name="Iridium Sprinkler",
+            name="Return Scepter",
             category="Wiki Lookup",
             season="",
-            description="Waters 24 adjacent tiles every morning.",
+            description="A golden tool sold by Krobus that warps you straight to your farmhouse door.",
             trivia="",
             source="wiki",
-            custom_wiki_url="https://stardewvalleywiki.com/Iridium_Sprinkler",
+            custom_wiki_url="https://stardewvalleywiki.com/Return_Scepter",
         )
-        if "sprinkler" in q.lower()
+        if "scepter" in q.lower()
         else None
     )
 
@@ -242,14 +242,14 @@ def test_wiki_fallback_replies_and_flags_missing_item_while_tier3_is_silent(tmp_
             bot_username="Stardew-Valley-Bot",
             clock_fn=lambda: 5000.0,
         )
-        c_wiki = _fake_comment(comment_id="w1", author="farmerA", body="Need [[Iridium Sprinkler]]", thread_id="tw1")
+        c_wiki = _fake_comment(comment_id="w1", author="farmerA", body="Need [[Return Scepter]]", thread_id="tw1")
         c_miss = _fake_comment(comment_id="w2", author="farmerB", body="What is [[NotARealThing999]]?", thread_id="tw2")
 
         assert runner.process_thing(c_wiki, "comment") == "replied"
         c_wiki.reply.assert_called_once()
         flagged = store.get_flagged_missing_items()
         assert len(flagged) == 1
-        assert flagged[0]["display_name"] == "Iridium Sprinkler"
+        assert flagged[0]["display_name"] == "Return Scepter"
 
         assert runner.process_thing(c_miss, "comment") == "skipped_unknown_items"
         c_miss.reply.assert_not_called()
